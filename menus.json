@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:32:10+01:00",
+ "updated": "2026-11-30T17:51:32+01:00",
  "date": "2026-11-30",
  "restaurants": [
   {
@@ -1585,30 +1585,6 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Vier koreanische Teigtaschen mit Kimchifüllung auf Wokgemüse mit Erdnuss-Chili-Dip",
-     "price": 8.07,
-     "meal": "mittag",
-     "date": "2026-11-30"
-    },
-    {
-     "name": "Seelachsfilet \"Reis-Popper\" mit tomatisiertem Paprika-Zucchinigemüse und Reis",
-     "price": 8.27,
-     "meal": "mittag",
-     "date": "2026-11-30"
-    },
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-11-30"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-11-30"
-    },
-    {
      "name": "Gemüse Lasagne mit Tomatensauce",
      "price": 7.57,
      "meal": "abend",
@@ -1655,30 +1631,6 @@
     {
      "date": "2026-11-30",
      "dishes": [
-      {
-       "name": "Vier koreanische Teigtaschen mit Kimchifüllung auf Wokgemüse mit Erdnuss-Chili-Dip",
-       "price": 8.07,
-       "meal": "mittag",
-       "date": "2026-11-30"
-      },
-      {
-       "name": "Seelachsfilet \"Reis-Popper\" mit tomatisiertem Paprika-Zucchinigemüse und Reis",
-       "price": 8.27,
-       "meal": "mittag",
-       "date": "2026-11-30"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-11-30"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-11-30"
-      },
       {
        "name": "Gemüse Lasagne mit Tomatensauce",
        "price": 7.57,
