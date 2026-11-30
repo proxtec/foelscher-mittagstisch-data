@@ -1,278 +1,7 @@
 {
- "updated": "2026-11-29T19:47:34+01:00",
- "date": "2026-11-29",
+ "updated": "2026-11-30T12:53:11+01:00",
+ "date": "2026-11-30",
  "restaurants": [
-  {
-   "id": "subway-fulda",
-   "name": "Subway",
-   "premium": false,
-   "address": "Bahnhofstraße 5, 36037 Fulda",
-   "locations": [
-    "Alte Ziegelei 17, 36100 Petersberg"
-   ],
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
-   "dishes": [
-    {
-     "name": "Sub des Tages: BBQ Rib",
-     "price": 3.99,
-     "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-11-29"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-11-29",
-     "dishes": [
-      {
-       "name": "Sub des Tages: BBQ Rib",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-11-29"
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Italian B.M.T.",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-11-30"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Nacho Chicken",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-01"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-02"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Fajita",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Tuna",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-04"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Tandoori",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-05"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "dishes": [
-      {
-       "name": "Sub des Tages: BBQ Rib",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-06"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Italian B.M.T.",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Nacho Chicken",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Fajita",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Tuna",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Tandoori",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-12"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "dishes": [
-      {
-       "name": "Sub des Tages: BBQ Rib",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-13"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Italian B.M.T.",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Nacho Chicken",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-15"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-16"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Fajita",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Tuna",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Tandoori",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-19"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
-   "id": "metzgerei-wehner",
-   "name": "Fleischerei Wehner",
-   "premium": false,
-   "address": "Wallweg 26, 36043 Fulda",
-   "fallbackUrl": "https://www.instagram.com/fleischerei_wehner/",
-   "dishes": [],
-   "days": [],
-   "status": "link"
-  },
   {
    "id": "es-bar",
    "name": "E.S-Bar",
@@ -286,7 +15,77 @@
     4
    ],
    "fallbackUrl": "https://www.es-bar.com/assets/es-bar/speisekarte_esbar.pdf",
-   "dishes": [],
+   "dishes": [
+    {
+     "name": "Hamburger",
+     "price": 8.5,
+     "date": "2026-11-30",
+     "note": "Der Klassiker"
+    },
+    {
+     "name": "Cheeseburger",
+     "price": 9.5,
+     "date": "2026-11-30",
+     "note": "plus Käse und gebratenen Zwiebeln"
+    },
+    {
+     "name": "BBQ Burger",
+     "price": 11.0,
+     "date": "2026-11-30",
+     "note": "Bacon & BBQ-Soße"
+    },
+    {
+     "name": "Chicken Burger",
+     "price": 11.0,
+     "date": "2026-11-30",
+     "note": "Knuspriges Hähnchen, Caesar-Style"
+    },
+    {
+     "name": "Grillgemüse Burger (vegetarisch)",
+     "price": 9.5,
+     "date": "2026-11-30",
+     "note": "Mediterranes Gemüse im Brioche"
+    },
+    {
+     "name": "Camembert Burger (vegetarisch)",
+     "price": 11.0,
+     "date": "2026-11-30",
+     "note": "Cremiger Käse mit Preiselbeeren"
+    },
+    {
+     "name": "Kartoffelsuppe",
+     "price": 7.0,
+     "date": "2026-11-30",
+     "note": "mit Brot aus der Backstube"
+    },
+    {
+     "name": "Gulaschsuppe",
+     "price": 8.5,
+     "date": "2026-11-30",
+     "note": "mit Brot aus der Backstube"
+    },
+    {
+     "name": "Bratwurst",
+     "price": 4.0,
+     "date": "2026-11-30",
+     "note": "im Brötchen oder mit Brot"
+    },
+    {
+     "name": "Rindswurst",
+     "price": 4.0,
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Currywurst",
+     "price": 4.5,
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Currywurst mit Pommes",
+     "price": 8.0,
+     "date": "2026-11-30"
+    }
+   ],
    "days": [
     {
      "date": "2026-11-30",
@@ -1029,7 +828,7 @@
      ]
     }
    ],
-   "status": "closed"
+   "status": "ok"
   },
   {
    "id": "fleischerei-gies",
@@ -1050,7 +849,75 @@
     4
    ],
    "fallbackUrl": "https://fleischerei-gies.de/#mittagstisch",
-   "dishes": [],
+   "dishes": [
+    {
+     "name": "Spaghetti „Bolognese“, dazu Blattsalat",
+     "price": 8.5,
+     "date": "2026-11-30",
+     "note": "Menü 1"
+    },
+    {
+     "name": "Pasta-Pfanne mit Spinat, Paprika und Parmesan, dazu Obst (veget.)",
+     "price": 7.5,
+     "date": "2026-11-30",
+     "note": "Menü 2"
+    },
+    {
+     "name": "Salatvariationen in Essig-Öl-Dressing mit gegr. Putenbruststreifen",
+     "price": 6.8,
+     "date": "2026-11-30",
+     "note": "Menü 3"
+    },
+    {
+     "name": "\"Schnitzel mit Soße, Pommes und Salat",
+     "price": 8.9,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "\"Klops mit Bratensoße und Kartoffelsalat oder Pommes",
+     "price": 6.5,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "Portion Gulaschsuppe mit Brötchen",
+     "price": 7.6,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "Salatteller",
+     "price": 6.8,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "!Hsm. Bratwurst mit Bratensoße und Kartoffelsalat oder Pommes",
+     "price": 6.5,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "Salamibaguette",
+     "price": 3.9,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    },
+    {
+     "name": "Schinkenbaguette",
+     "price": 3.9,
+     "date": "2026-11-30",
+     "note": "täglich",
+     "daily": true
+    }
+   ],
    "days": [
     {
      "date": "2026-11-30",
@@ -1473,7 +1340,7 @@
      ]
     }
    ],
-   "status": "closed"
+   "status": "ok"
   },
   {
    "id": "metzgerei-schneider",
@@ -1491,9 +1358,214 @@
     5
    ],
    "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
-   "dishes": [],
-   "days": [],
-   "status": "closed"
+   "dishes": [
+    {
+     "name": "Tomaten-Hackfleischsoße mit Nudeln und Salat",
+     "price": 9.0,
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Kartoffelpuffer mit Apfelmus",
+     "price": 6.0,
+     "daily": true,
+     "date": "2026-11-30"
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-11-30",
+     "dishes": [
+      {
+       "name": "Tomaten-Hackfleischsoße mit Nudeln und Salat",
+       "price": 9.0,
+       "date": "2026-11-30"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "dishes": [
+      {
+       "name": "Gefüllte Hacksteaks mit Petersilienkartoffeln und Kohlrabi",
+       "price": 9.0,
+       "date": "2026-12-01"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "dishes": [
+      {
+       "name": "Sahneschnitzel mit Pommes Frites und Salat",
+       "price": 9.0,
+       "date": "2026-12-02"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "dishes": [
+      {
+       "name": "Burgunder Braten mit Klößen und Kaisergemüse",
+       "price": 9.0,
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "dishes": [
+      {
+       "name": "Fischfilet „Tomate-Mozzarella“mit Tomatensoße, Reis und Salat",
+       "price": 9.5,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "dishes": [
+      {
+       "name": "Erbsensuppe mit Würstchen und Brötchen",
+       "price": 6.8,
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "dishes": [
+      {
+       "name": "Gulasch mit Spätzle und Salat",
+       "price": 9.0,
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Rippchen mit Kartoffelpüree und Sauerkraut",
+       "price": 9.0,
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Schnitzel „Italia“ mit Schwenkkartoffeln und Salat",
+       "price": 9.0,
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Rindergulasch mit Semmelknödeln und Apfel-Rotkohl",
+       "price": 9.5,
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Fleischkäse mit Spiegelei, Salzkartoffeln und Spinat",
+       "price": 9.0,
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dishes": [
+      {
+       "name": "Erbsensuppe mit Würstchen und Brötchen",
+       "price": 6.8,
+       "date": "2026-12-12"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-12"
+      }
+     ]
+    }
+   ],
+   "status": "ok"
   },
   {
    "id": "mensa-hs-fulda",
@@ -1511,7 +1583,104 @@
     5
    ],
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [],
+   "dishes": [
+    {
+     "name": "Weizenpasta mit Sauce Bolognese",
+     "price": 6.77,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vollkornpasta mit Sauce Bolognese",
+     "price": 6.77,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Weizenpasta mit Sojabolognese",
+     "price": 6.57,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vollkornpasta mit Sojabolognese",
+     "price": 6.57,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Weizenpasta mit Kürbis-Currysauce",
+     "price": 6.37,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vollkornpasta mit Kürbis-Currysauce",
+     "price": 6.37,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vier koreanische Teigtaschen mit Kimchifüllung auf Wokgemüse mit Erdnuss-Chili-Dip",
+     "price": 8.07,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Schweinegeschnetzeltes Saltimbocca-Art mit Prinzessbohnen und Tagliatelle",
+     "price": 7.67,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Seelachsfilet \"Reis-Popper\" mit tomatisiertem Paprika-Zucchinigemüse und Reis",
+     "price": 8.27,
+     "meal": "mittag",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Gemüse Lasagne mit Tomatensauce",
+     "price": 7.57,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vegane-Nuggets mit pikanter Tomatensalsa und Langkornreis",
+     "price": 6.77,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Chicken Nuggets mit süß-saurer Sauce mit Langkornreis",
+     "price": 7.37,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Weizenpasta mit Sauce Bolognese",
+     "price": 6.77,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Weizenpasta mit Kokos-Curry-Sauce",
+     "price": 6.37,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+     "price": 7.92,
+     "meal": "abend",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+     "price": 7.92,
+     "meal": "abend",
+     "date": "2026-11-30"
+    }
+   ],
    "days": [
     {
      "date": "2026-11-30",
@@ -1541,13 +1710,13 @@
        "date": "2026-11-30"
       },
       {
-       "name": "Weizenpasta",
+       "name": "Weizenpasta mit Kürbis-Currysauce",
        "price": 6.37,
        "meal": "mittag",
        "date": "2026-11-30"
       },
       {
-       "name": "Vollkornpasta",
+       "name": "Vollkornpasta mit Kürbis-Currysauce",
        "price": 6.37,
        "meal": "mittag",
        "date": "2026-11-30"
@@ -1571,19 +1740,19 @@
        "date": "2026-11-30"
       },
       {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Gemüse Lasagne mit Tomatensauce",
+       "price": 7.57,
        "meal": "abend",
        "date": "2026-11-30"
       },
       {
-       "name": "Gemüse-Nuggets mit Dip/Sauce des Tages und Langkornreis",
+       "name": "Vegane-Nuggets mit pikanter Tomatensalsa und Langkornreis",
        "price": 6.77,
        "meal": "abend",
        "date": "2026-11-30"
       },
       {
-       "name": "Chicken Nuggets mit Dip/Sauce des Tages mit Langkornreis",
+       "name": "Chicken Nuggets mit süß-saurer Sauce mit Langkornreis",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-11-30"
@@ -1591,6 +1760,12 @@
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-11-30"
+      },
+      {
+       "name": "Weizenpasta mit Kokos-Curry-Sauce",
+       "price": 6.37,
        "meal": "abend",
        "date": "2026-11-30"
       },
@@ -2476,7 +2651,7 @@
      ]
     }
    ],
-   "status": "closed"
+   "status": "ok"
   },
   {
    "id": "metzgerei-robert-mueller",
@@ -2492,7 +2667,13 @@
     4
    ],
    "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
-   "dishes": [],
+   "dishes": [
+    {
+     "name": "Spiessbraten würzig”, mit Bratensauce und Schwenkkartoffeln",
+     "price": 8.95,
+     "date": "2026-11-30"
+    }
+   ],
    "days": [
     {
      "date": "2026-11-30",
@@ -2545,7 +2726,278 @@
      ]
     }
    ],
-   "status": "closed"
+   "status": "ok"
+  },
+  {
+   "id": "subway-fulda",
+   "name": "Subway",
+   "premium": false,
+   "address": "Bahnhofstraße 5, 36037 Fulda",
+   "locations": [
+    "Alte Ziegelei 17, 36100 Petersberg"
+   ],
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
+   "dishes": [
+    {
+     "name": "Sub des Tages: Italian B.M.T.",
+     "price": 3.99,
+     "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+     "date": "2026-11-30"
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-11-30",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Italian B.M.T.",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Nacho Chicken",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Fajita",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Tuna",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Tandoori",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "dishes": [
+      {
+       "name": "Sub des Tages: BBQ Rib",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Italian B.M.T.",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Nacho Chicken",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Fajita",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Tuna",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Tandoori",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "dishes": [
+      {
+       "name": "Sub des Tages: BBQ Rib",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-13"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Italian B.M.T.",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Nacho Chicken",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Fajita",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Tuna",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Tandoori",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "dishes": [
+      {
+       "name": "Sub des Tages: BBQ Rib",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-20"
+      }
+     ]
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "metzgerei-wehner",
+   "name": "Fleischerei Wehner",
+   "premium": false,
+   "address": "Wallweg 26, 36043 Fulda",
+   "fallbackUrl": "https://www.instagram.com/fleischerei_wehner/",
+   "dishes": [],
+   "days": [],
+   "status": "link"
   },
   {
    "id": "metzgerei-wiegand",
