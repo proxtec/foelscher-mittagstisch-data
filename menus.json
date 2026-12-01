@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:29:49+01:00",
+ "updated": "2026-12-01T20:33:52+01:00",
  "date": "2026-12-01",
  "restaurants": [
   {
@@ -1497,74 +1497,20 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Vollkornpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Weizenpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Vollkornpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Eblypfanne mit Schmorgemüse und veganem Knoblauch-VeJog",
-     "price": 6.97,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Gemüse-Tortilla mit Ajvar und Rucola Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 7.07,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Knusprige Chicken Nuggets mit Honig-Senf-Dip und Country-Kartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 7.97,
-     "meal": "mittag",
-     "date": "2026-12-01"
-    },
-    {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
+     "name": "Mensa Burger Vegan mit einem Gemüsepatty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce und Pommes frites",
+     "price": 7.69,
      "meal": "abend",
      "date": "2026-12-01"
     },
     {
-     "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
-     "price": 6.77,
+     "name": "Mensa Burger mit einem Crunchy-Chicken-Patty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce und Pommes frites",
+     "price": 8.49,
      "meal": "abend",
      "date": "2026-12-01"
     },
     {
-     "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-     "price": 7.97,
+     "name": "Mensa Burger mit Rindfleischpatty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce Pommes frites",
+     "price": 8.99,
      "meal": "abend",
      "date": "2026-12-01"
     },
@@ -1575,7 +1521,13 @@
      "date": "2026-12-01"
     },
     {
-     "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
+     "name": "Weizenpasta mit Kürbis-Currysauce",
+     "price": 6.37,
+     "meal": "abend",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
      "price": 8.22,
      "meal": "abend",
      "date": "2026-12-01"
@@ -1598,74 +1550,20 @@
      "date": "2026-12-01",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Eblypfanne mit Schmorgemüse und veganem Knoblauch-VeJog",
-       "price": 6.97,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Gemüse-Tortilla mit Ajvar und Rucola Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 7.07,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Knusprige Chicken Nuggets mit Honig-Senf-Dip und Country-Kartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 7.97,
-       "meal": "mittag",
-       "date": "2026-12-01"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Mensa Burger Vegan mit einem Gemüsepatty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce und Pommes frites",
+       "price": 7.69,
        "meal": "abend",
        "date": "2026-12-01"
       },
       {
-       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
-       "price": 6.77,
+       "name": "Mensa Burger mit einem Crunchy-Chicken-Patty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce und Pommes frites",
+       "price": 8.49,
        "meal": "abend",
        "date": "2026-12-01"
       },
       {
-       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.97,
+       "name": "Mensa Burger mit Rindfleischpatty Eisbergsalat, Tomaten, Gurken, Zwiebel, Hamburgersauce Pommes frites",
+       "price": 8.99,
        "meal": "abend",
        "date": "2026-12-01"
       },
@@ -1676,7 +1574,13 @@
        "date": "2026-12-01"
       },
       {
-       "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
+       "name": "Weizenpasta mit Kürbis-Currysauce",
+       "price": 6.37,
+       "meal": "abend",
+       "date": "2026-12-01"
+      },
+      {
+       "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
        "price": 8.22,
        "meal": "abend",
        "date": "2026-12-01"
