@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:43:44+01:00",
+ "updated": "2026-12-02T09:07:27+01:00",
  "date": "2026-12-02",
  "restaurants": [
   {
@@ -1463,12 +1463,6 @@
      "date": "2026-12-02"
     },
     {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
-     "meal": "abend",
-     "date": "2026-12-02"
-    },
-    {
      "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
      "price": 6.57,
      "meal": "abend",
@@ -1555,12 +1549,6 @@
        "name": "Lütticher Hackfleischbällchen in kräftiger Dunkelbiersauce und Salzkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
        "price": 7.47,
        "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
        "date": "2026-12-02"
       },
       {
