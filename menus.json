@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:09:32+01:00",
+ "updated": "2026-12-03T11:11:09+01:00",
  "date": "2026-12-03",
  "restaurants": [
   {
@@ -1345,13 +1345,13 @@
      "date": "2026-12-03"
     },
     {
-     "name": "Weizenpasta",
+     "name": "Weizenpasta mit Ratatouillesauce",
      "price": 6.37,
      "meal": "mittag",
      "date": "2026-12-03"
     },
     {
-     "name": "Vollkornpasta",
+     "name": "Vollkornpasta mit Ratatouillesauce",
      "price": 6.37,
      "meal": "mittag",
      "date": "2026-12-03"
@@ -1405,6 +1405,18 @@
      "date": "2026-12-03"
     },
     {
+     "name": "Weizenpasta mit Kürbis-Currysauce",
+     "price": 6.37,
+     "meal": "abend",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
+     "price": 8.22,
+     "meal": "abend",
+     "date": "2026-12-03"
+    },
+    {
      "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
      "price": 7.92,
      "meal": "abend",
@@ -1446,13 +1458,13 @@
        "date": "2026-12-03"
       },
       {
-       "name": "Weizenpasta",
+       "name": "Weizenpasta mit Ratatouillesauce",
        "price": 6.37,
        "meal": "mittag",
        "date": "2026-12-03"
       },
       {
-       "name": "Vollkornpasta",
+       "name": "Vollkornpasta mit Ratatouillesauce",
        "price": 6.37,
        "meal": "mittag",
        "date": "2026-12-03"
@@ -1502,6 +1514,18 @@
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Weizenpasta mit Kürbis-Currysauce",
+       "price": 6.37,
+       "meal": "abend",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
        "meal": "abend",
        "date": "2026-12-03"
       },
