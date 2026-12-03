@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:55:01+01:00",
+ "updated": "2026-12-03T09:09:32+01:00",
  "date": "2026-12-03",
  "restaurants": [
   {
@@ -1375,20 +1375,26 @@
      "date": "2026-12-03"
     },
     {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
-     "meal": "abend",
+     "name": "Herzhafter Erbseneintopf mit Kassler und einem Brötchen",
+     "price": 7.07,
+     "meal": "mittag",
      "date": "2026-12-03"
     },
     {
-     "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
+     "name": "Kohlrabi - Tabouleh mit Planted Chicken Kräuter-Zitrone und veganer Sour-Cream",
      "price": 7.37,
      "meal": "abend",
      "date": "2026-12-03"
     },
     {
-     "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
-     "price": 8.17,
+     "name": "Falafel-Teller mit Krautsalat und Erdnuss-Chili-Dip dazu Reis",
+     "price": 7.57,
+     "meal": "abend",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Geflügel-Döner-Teller mit Weißkrautsalat und Knoblauchsoße dazu Reis",
+     "price": 7.77,
      "meal": "abend",
      "date": "2026-12-03"
     },
@@ -1470,20 +1476,26 @@
        "date": "2026-12-03"
       },
       {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
+       "name": "Herzhafter Erbseneintopf mit Kassler und einem Brötchen",
+       "price": 7.07,
+       "meal": "mittag",
        "date": "2026-12-03"
       },
       {
-       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
+       "name": "Kohlrabi - Tabouleh mit Planted Chicken Kräuter-Zitrone und veganer Sour-Cream",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-12-03"
       },
       {
-       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
-       "price": 8.17,
+       "name": "Falafel-Teller mit Krautsalat und Erdnuss-Chili-Dip dazu Reis",
+       "price": 7.57,
+       "meal": "abend",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Geflügel-Döner-Teller mit Weißkrautsalat und Knoblauchsoße dazu Reis",
+       "price": 7.77,
        "meal": "abend",
        "date": "2026-12-03"
       },
@@ -1547,8 +1559,8 @@
        "date": "2026-12-04"
       },
       {
-       "name": "Vegane Bratwurst mit hausgemachter Currysauce und Potato Wedges dazu verschiedene Currys zur Auswahl",
-       "price": 7.17,
+       "name": "Eblypfanne mit Schmorgemüse und veganem Knoblauch-VeJog",
+       "price": 6.77,
        "meal": "mittag",
        "date": "2026-12-04"
       },
