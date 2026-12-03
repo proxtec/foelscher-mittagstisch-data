@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T09:07:27+01:00",
- "date": "2026-12-02",
+ "updated": "2026-12-03T01:42:24+01:00",
+ "date": "2026-12-03",
  "restaurants": [
   {
    "id": "es-bar",
@@ -19,148 +19,74 @@
     {
      "name": "Hamburger",
      "price": 8.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Der Klassiker"
     },
     {
      "name": "Cheeseburger",
      "price": 9.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "plus Käse und gebratenen Zwiebeln"
     },
     {
      "name": "BBQ Burger",
      "price": 11.0,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Bacon & BBQ-Soße"
     },
     {
      "name": "Chicken Burger",
      "price": 11.0,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Knuspriges Hähnchen, Caesar-Style"
     },
     {
      "name": "Grillgemüse Burger (vegetarisch)",
      "price": 9.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Mediterranes Gemüse im Brioche"
     },
     {
      "name": "Camembert Burger (vegetarisch)",
      "price": 11.0,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Cremiger Käse mit Preiselbeeren"
     },
     {
      "name": "Kartoffelsuppe",
      "price": 7.0,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "mit Brot aus der Backstube"
     },
     {
      "name": "Gulaschsuppe",
      "price": 8.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "mit Brot aus der Backstube"
     },
     {
      "name": "Bratwurst",
      "price": 4.0,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "im Brötchen oder mit Brot"
     },
     {
      "name": "Rindswurst",
      "price": 4.0,
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Currywurst",
      "price": 4.5,
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Currywurst mit Pommes",
      "price": 8.0,
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Hamburger",
-       "price": 8.5,
-       "date": "2026-12-02",
-       "note": "Der Klassiker"
-      },
-      {
-       "name": "Cheeseburger",
-       "price": 9.5,
-       "date": "2026-12-02",
-       "note": "plus Käse und gebratenen Zwiebeln"
-      },
-      {
-       "name": "BBQ Burger",
-       "price": 11.0,
-       "date": "2026-12-02",
-       "note": "Bacon & BBQ-Soße"
-      },
-      {
-       "name": "Chicken Burger",
-       "price": 11.0,
-       "date": "2026-12-02",
-       "note": "Knuspriges Hähnchen, Caesar-Style"
-      },
-      {
-       "name": "Grillgemüse Burger (vegetarisch)",
-       "price": 9.5,
-       "date": "2026-12-02",
-       "note": "Mediterranes Gemüse im Brioche"
-      },
-      {
-       "name": "Camembert Burger (vegetarisch)",
-       "price": 11.0,
-       "date": "2026-12-02",
-       "note": "Cremiger Käse mit Preiselbeeren"
-      },
-      {
-       "name": "Kartoffelsuppe",
-       "price": 7.0,
-       "date": "2026-12-02",
-       "note": "mit Brot aus der Backstube"
-      },
-      {
-       "name": "Gulaschsuppe",
-       "price": 8.5,
-       "date": "2026-12-02",
-       "note": "mit Brot aus der Backstube"
-      },
-      {
-       "name": "Bratwurst",
-       "price": 4.0,
-       "date": "2026-12-02",
-       "note": "im Brötchen oder mit Brot"
-      },
-      {
-       "name": "Rindswurst",
-       "price": 4.0,
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Currywurst",
-       "price": 4.5,
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Currywurst mit Pommes",
-       "price": 8.0,
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -826,6 +752,80 @@
        "date": "2026-12-15"
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "dishes": [
+      {
+       "name": "Hamburger",
+       "price": 8.5,
+       "date": "2026-12-16",
+       "note": "Der Klassiker"
+      },
+      {
+       "name": "Cheeseburger",
+       "price": 9.5,
+       "date": "2026-12-16",
+       "note": "plus Käse und gebratenen Zwiebeln"
+      },
+      {
+       "name": "BBQ Burger",
+       "price": 11.0,
+       "date": "2026-12-16",
+       "note": "Bacon & BBQ-Soße"
+      },
+      {
+       "name": "Chicken Burger",
+       "price": 11.0,
+       "date": "2026-12-16",
+       "note": "Knuspriges Hähnchen, Caesar-Style"
+      },
+      {
+       "name": "Grillgemüse Burger (vegetarisch)",
+       "price": 9.5,
+       "date": "2026-12-16",
+       "note": "Mediterranes Gemüse im Brioche"
+      },
+      {
+       "name": "Camembert Burger (vegetarisch)",
+       "price": 11.0,
+       "date": "2026-12-16",
+       "note": "Cremiger Käse mit Preiselbeeren"
+      },
+      {
+       "name": "Kartoffelsuppe",
+       "price": 7.0,
+       "date": "2026-12-16",
+       "note": "mit Brot aus der Backstube"
+      },
+      {
+       "name": "Gulaschsuppe",
+       "price": 8.5,
+       "date": "2026-12-16",
+       "note": "mit Brot aus der Backstube"
+      },
+      {
+       "name": "Bratwurst",
+       "price": 4.0,
+       "date": "2026-12-16",
+       "note": "im Brötchen oder mit Brot"
+      },
+      {
+       "name": "Rindswurst",
+       "price": 4.0,
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Currywurst",
+       "price": 4.5,
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Currywurst mit Pommes",
+       "price": 8.0,
+       "date": "2026-12-16"
+      }
+     ]
     }
    ],
    "status": "ok"
@@ -851,146 +851,74 @@
    "fallbackUrl": "https://fleischerei-gies.de/#mittagstisch",
    "dishes": [
     {
-     "name": "Paprikaschnitzel „Ungaria“ mit Rösti und gemischtem Blattsalat",
+     "name": "Krustenbraten mit Wedges, Pfefferrahmsoße und hausmacher Krautsalat",
      "price": 9.4,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Menü 1"
     },
     {
-     "name": "Rahmschwammerl mit Semmelknödel, dazu Jogurt-Dessert (veget.)",
-     "price": 8.5,
-     "date": "2026-12-02",
+     "name": "Käsespätzle mit Schmelzzwiebeln und gemischtem Blattsalat (veget.)",
+     "price": 7.9,
+     "date": "2026-12-03",
      "note": "Menü 2"
     },
     {
-     "name": "Chef-Salat mit grünen Salat, Schinken, Käse, Putenfleisch und Ei",
+     "name": "Griechischer Salat mit Tomaten, Gurke, Schafskäse und Salami",
      "price": 6.8,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "Menü 3"
     },
     {
      "name": "\"Schnitzel mit Soße, Pommes und Salat",
      "price": 8.9,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "\"Klops mit Bratensoße und Kartoffelsalat oder Pommes",
      "price": 6.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "Portion Gulaschsuppe mit Brötchen",
      "price": 7.6,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "Salatteller",
      "price": 6.8,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "!Hsm. Bratwurst mit Bratensoße und Kartoffelsalat oder Pommes",
      "price": 6.5,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "Salamibaguette",
      "price": 3.9,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     },
     {
      "name": "Schinkenbaguette",
      "price": 3.9,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "note": "täglich",
      "daily": true
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Paprikaschnitzel „Ungaria“ mit Rösti und gemischtem Blattsalat",
-       "price": 9.4,
-       "date": "2026-12-02",
-       "note": "Menü 1"
-      },
-      {
-       "name": "Rahmschwammerl mit Semmelknödel, dazu Jogurt-Dessert (veget.)",
-       "price": 8.5,
-       "date": "2026-12-02",
-       "note": "Menü 2"
-      },
-      {
-       "name": "Chef-Salat mit grünen Salat, Schinken, Käse, Putenfleisch und Ei",
-       "price": 6.8,
-       "date": "2026-12-02",
-       "note": "Menü 3"
-      },
-      {
-       "name": "\"Schnitzel mit Soße, Pommes und Salat",
-       "price": 8.9,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "\"Klops mit Bratensoße und Kartoffelsalat oder Pommes",
-       "price": 6.5,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Portion Gulaschsuppe mit Brötchen",
-       "price": 7.6,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Salatteller",
-       "price": 6.8,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "!Hsm. Bratwurst mit Bratensoße und Kartoffelsalat oder Pommes",
-       "price": 6.5,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Salamibaguette",
-       "price": 3.9,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Schinkenbaguette",
-       "price": 3.9,
-       "date": "2026-12-02",
-       "note": "täglich",
-       "daily": true
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -1216,34 +1144,18 @@
    "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
    "dishes": [
     {
-     "name": "Sahneschnitzel mit Pommes Frites und Salat",
+     "name": "Burgunder Braten mit Klößen und Kaisergemüse",
      "price": 9.0,
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Kartoffelpuffer mit Apfelmus",
      "price": 6.0,
      "daily": true,
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Sahneschnitzel mit Pommes Frites und Salat",
-       "price": 9.0,
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -1412,177 +1324,94 @@
      "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Vollkornpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Weizenpasta mit Sojabolognese",
      "price": 6.57,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Vollkornpasta mit Sojabolognese",
      "price": 6.57,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Weizenpasta",
      "price": 6.37,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Vollkornpasta",
      "price": 6.37,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
-     "name": "Kohlrabi - Tabouleh mit Planted Chicken Kräuter-Zitrone und veganer Sour-Cream",
-     "price": 7.37,
+     "name": "Gnocchi mit buntem tomatisierten Gemüse und pflanzlichem Limetten-VeJog",
+     "price": 7.17,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
-     "name": "Gefüllte Paprikaschote mit Reis und Tofu auf Blattspinat",
+     "name": "Bayrischer Apfelstrudel mit Vanillesauce",
+     "price": 6.97,
+     "meal": "mittag",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Schweineschnitzel mit Champignonrahmsauce und Kroketten",
      "price": 8.27,
      "meal": "mittag",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
-     "name": "Lütticher Hackfleischbällchen in kräftiger Dunkelbiersauce und Salzkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 7.47,
-     "meal": "mittag",
-     "date": "2026-12-02"
-    },
-    {
-     "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
+     "name": "Kichererbsen Tikka Masala mit Langkornreis",
      "price": 6.57,
      "meal": "abend",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
-     "name": "Paniertes Hähnchenschnitzel mit Dip/Sauce des Tages und Langkornreis",
-     "price": 7.17,
+     "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
+     "price": 7.37,
      "meal": "abend",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
+     "price": 8.17,
+     "meal": "abend",
+     "date": "2026-12-03"
     },
     {
      "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "abend",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
      "price": 7.92,
      "meal": "abend",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     },
     {
      "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
      "price": 7.92,
      "meal": "abend",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Kohlrabi - Tabouleh mit Planted Chicken Kräuter-Zitrone und veganer Sour-Cream",
-       "price": 7.37,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Gefüllte Paprikaschote mit Reis und Tofu auf Blattspinat",
-       "price": 8.27,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Lütticher Hackfleischbällchen in kräftiger Dunkelbiersauce und Salzkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 7.47,
-       "meal": "mittag",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Paniertes Hähnchenschnitzel mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.17,
-       "meal": "abend",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -2273,22 +2102,12 @@
    "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
    "dishes": [
     {
-     "name": "Überbackenes Schnitzel yorn Schwein, mit frites",
-     "price": 8.05,
-     "date": "2026-12-02"
+     "name": "Rinderroulade hausgemacht”, mit Kartoffelgratin",
+     "price": 9.95,
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Überbackenes Schnitzel yorn Schwein, mit frites",
-       "price": 8.05,
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -2329,32 +2148,17 @@
    "fallbackUrl": "https://www.metzgerei-wiegand.de/mittagstisch/",
    "dishes": [
     {
-     "name": "Klops mit Zwiebeln und Beilage nach Wahl.",
-     "price": 8.5,
-     "date": "2026-12-02"
+     "name": "Gegrillte Haxe",
+     "price": 5.9,
+     "date": "2026-12-03"
     },
     {
-     "name": "Putencurrypfanne mit Früchten dazu Reis.",
-     "price": 10.0,
-     "date": "2026-12-02"
+     "name": "Gekochtes Rippchen mit Sauerkraut dazu Kartoffelpüree.",
+     "price": 12.0,
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Klops mit Zwiebeln und Beilage nach Wahl.",
-       "price": 8.5,
-       "date": "2026-12-02"
-      },
-      {
-       "name": "Putencurrypfanne mit Früchten dazu Reis.",
-       "price": 10.0,
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -2408,24 +2212,13 @@
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
    "dishes": [
     {
-     "name": "Sub des Tages: Plant-based Chicken Teriyaki",
+     "name": "Sub des Tages: Chicken Fajita",
      "price": 3.99,
      "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-12-02"
+     "date": "2026-12-03"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-02",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-02"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "dishes": [
@@ -2643,6 +2436,17 @@
        "price": 3.99,
        "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
        "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Plant-based Chicken Teriyaki",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-23"
       }
      ]
     }
