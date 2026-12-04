@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:49+01:00",
+ "updated": "2026-12-04T16:19:30+01:00",
  "date": "2026-12-04",
  "restaurants": [
   {
@@ -1233,73 +1233,13 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Vollkornpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Weizenpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Vollkornpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Eblypfanne mit Schmorgemüse und veganem Knoblauch-VeJog",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Hähnchenfiletspieß auf Ratatouillegemüse und Langkornreis",
-     "price": 7.97,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Hamburger Pannfisch mit Senfsauce und Bratkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 8.77,
-     "meal": "mittag",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
+     "name": "Gnocchi-Gemüse-Auflauf mit Veganen Schmelz überbacken",
+     "price": 7.17,
      "meal": "abend",
      "date": "2026-12-04"
     },
     {
-     "name": "Chili sin carne mit Dip/Sauce des Tages und Langkornreis",
-     "price": 6.57,
-     "meal": "abend",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "Bratwurst mit Dip/Sauce des Tages und Langkornreis",
+     "name": "Bratwurst mit Hausgemachte Currysauce und Pommes frites",
      "price": 7.37,
      "meal": "abend",
      "date": "2026-12-04"
@@ -1307,6 +1247,18 @@
     {
      "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
+     "meal": "abend",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Weizenpasta mit Kürbis-Currysauce",
+     "price": 6.37,
+     "meal": "abend",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
+     "price": 8.22,
      "meal": "abend",
      "date": "2026-12-04"
     },
@@ -1328,73 +1280,13 @@
      "date": "2026-12-04",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Eblypfanne mit Schmorgemüse und veganem Knoblauch-VeJog",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Hähnchenfiletspieß auf Ratatouillegemüse und Langkornreis",
-       "price": 7.97,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Hamburger Pannfisch mit Senfsauce und Bratkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 8.77,
-       "meal": "mittag",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Gnocchi-Gemüse-Auflauf mit Veganen Schmelz überbacken",
+       "price": 7.17,
        "meal": "abend",
        "date": "2026-12-04"
       },
       {
-       "name": "Chili sin carne mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-04"
-      },
-      {
-       "name": "Bratwurst mit Dip/Sauce des Tages und Langkornreis",
+       "name": "Bratwurst mit Hausgemachte Currysauce und Pommes frites",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-12-04"
@@ -1402,6 +1294,18 @@
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Weizenpasta mit Kürbis-Currysauce",
+       "price": 6.37,
+       "meal": "abend",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Feel-good-Bowl \"Winter\" mit Bunten Reis Ofen-Kürbis, Blattsalat, Rote Bete, Rotkraut,Feldsalat, Falafel Hirtenkäse Kürbiskerne und Mango sowie Tomatenpesto dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
        "meal": "abend",
        "date": "2026-12-04"
       },
@@ -1933,41 +1837,6 @@
    "status": "ok"
   },
   {
-   "id": "metzgerei-robert-mueller",
-   "name": "Metzgerei Robert Müller",
-   "premium": false,
-   "address": "Lehnerzer Straße 6, 36039 Fulda",
-   "phone": "06655 96030",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
-   "dishes": [
-    {
-     "name": "Rotbarschfilet mit Bratkartoffeln und Remoulade",
-     "price": 8.95,
-     "date": "2026-12-04"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-04",
-     "dishes": [
-      {
-       "name": "Rotbarschfilet mit Bratkartoffeln und Remoulade",
-       "price": 8.95,
-       "date": "2026-12-04"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
    "id": "metzgerei-wiegand",
    "name": "Metzgerei Wiegand",
    "premium": false,
@@ -2273,6 +2142,45 @@
     }
    ],
    "status": "ok"
+  },
+  {
+   "id": "metzgerei-robert-mueller",
+   "name": "Metzgerei Robert Müller",
+   "premium": false,
+   "address": "Lehnerzer Straße 6, 36039 Fulda",
+   "phone": "06655 96030",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-04",
+     "dishes": [
+      {
+       "name": "Rotbarschfilet mit Bratkartoffeln und Remoulade",
+       "price": 8.95,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "dishes": [
+      {
+       "name": "Vom und Tzaziki",
+       "price": 8.95,
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ],
+   "status": "fallback"
   },
   {
    "id": "metzgerei-wehner",
