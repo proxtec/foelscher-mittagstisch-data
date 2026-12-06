@@ -1,152 +1,7 @@
 {
- "updated": "2026-12-05T19:52:11+01:00",
- "date": "2026-12-05",
+ "updated": "2026-12-06T11:34:25+01:00",
+ "date": "2026-12-06",
  "restaurants": [
-  {
-   "id": "metzgerei-schneider",
-   "name": "Fleischerei Schneider",
-   "premium": false,
-   "address": "Abtstor 3, 36037 Fulda",
-   "phone": "0661 72828",
-   "openingHours": "Mo 06:30–14:00 · Di, Mi 06:30–15:00 · Do, Fr 06:30–16:00 · Sa 07:30–13:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
-   "dishes": [
-    {
-     "name": "Erbsensuppe mit Würstchen und Brötchen",
-     "price": 6.8,
-     "date": "2026-12-05"
-    },
-    {
-     "name": "Kartoffelpuffer mit Apfelmus",
-     "price": 6.0,
-     "daily": true,
-     "date": "2026-12-05"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-05",
-     "dishes": [
-      {
-       "name": "Erbsensuppe mit Würstchen und Brötchen",
-       "price": 6.8,
-       "date": "2026-12-05"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-05"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "dishes": [
-      {
-       "name": "Gulasch mit Spätzle und Salat",
-       "price": 9.0,
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "dishes": [
-      {
-       "name": "Rippchen mit Kartoffelpüree und Sauerkraut",
-       "price": 9.0,
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "dishes": [
-      {
-       "name": "Schnitzel „Italia“ mit Schwenkkartoffeln und Salat",
-       "price": 9.0,
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "dishes": [
-      {
-       "name": "Rindergulasch mit Semmelknödeln und Apfel-Rotkohl",
-       "price": 9.5,
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "dishes": [
-      {
-       "name": "Fleischkäse mit Spiegelei, Salzkartoffeln und Spinat",
-       "price": 9.0,
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "dishes": [
-      {
-       "name": "Erbsensuppe mit Würstchen und Brötchen",
-       "price": 6.8,
-       "date": "2026-12-12"
-      },
-      {
-       "name": "Kartoffelpuffer mit Apfelmus",
-       "price": 6.0,
-       "daily": true,
-       "date": "2026-12-12"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
   {
    "id": "subway-fulda",
    "name": "Subway",
@@ -167,24 +22,13 @@
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
    "dishes": [
     {
-     "name": "Sub des Tages: Chicken Tandoori",
+     "name": "Sub des Tages: BBQ Rib",
      "price": 3.99,
      "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-12-05"
+     "date": "2026-12-06"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-05",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Tandoori",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-05"
-      }
-     ]
-    },
     {
      "date": "2026-12-06",
      "dishes": [
@@ -404,540 +248,20 @@
        "date": "2026-12-25"
       }
      ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
-   "id": "mensa-hs-fulda",
-   "name": "Mensa Hochschule Fulda",
-   "premium": false,
-   "address": "Leipziger Straße 123, 36037 Fulda",
-   "phone": "0661 67918840",
-   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [],
-   "days": [
-    {
-     "date": "2026-12-05",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-05"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-05"
-      },
-      {
-       "name": "Blumenkohl-Käsetaler mit buntem tomatisierten Gemüse und Langkornreis",
-       "price": 8.07,
-       "meal": "mittag",
-       "date": "2026-12-05"
-      },
-      {
-       "name": "Schweinegeschnetzeltes Saltimbocca-Art mit Tagliatelle",
-       "price": 7.27,
-       "meal": "mittag",
-       "date": "2026-12-05"
-      }
-     ]
     },
     {
-     "date": "2026-12-07",
+     "date": "2026-12-26",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
-       "price": 7.07,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Kartoffelecken aus dem Ofen mit Kräuterquark und einer Salatgarnitur Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 6.67,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Gebackene Hähnchenbrust im Teigmantel mit süß-saurer Sauce und Langkornreis",
-       "price": 7.67,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Gemüse-Nuggets mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Chicken Nuggets mit Dip/Sauce des Tages mit Langkornreis",
-       "price": 7.37,
-       "meal": "abend",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weihnachtsmenü: Brew-bites-Gulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-       "price": 8.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Veganes Schnitzel mit veganem Kräuter-Dip und Paprikareis",
-       "price": 7.49,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weihnachtsmenü: Herzhaftes Hirschgulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-       "price": 9.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.97,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
-       "price": 8.22,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Soja-Pfannengyros mit Paprika, Zwiebeln mit veganem Tsatsiki und Vollkornreis",
-       "price": 6.47,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Vegetarische Maultaschen mit Zwiebel-Schmelz-Sauce und Schnittlauch",
-       "price": 7.57,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Schweinemedaillons mit Rotwein Sauce Spätzle und Spekulatiusbrösel",
-       "price": 8.39,
-       "meal": "mittag",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Paniertes Hähnchenschnitzel mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.17,
-       "meal": "abend",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-09"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vegane mexikanische Enchilada mit einer Salatgarnitur",
-       "price": 7.39,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Brokkoli-Blumenkohl-Gratin mit Gorgonzolasoße und Rucola",
-       "price": 6.89,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Paniertes Putenschnitzel mit Mango-Curry-Sauce und Langkornreis",
-       "price": 7.69,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
-       "price": 7.37,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
-       "price": 8.17,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Vegane Hackbällchen nach \"Königsberger Art\", mit Kapernsauce und Salzkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 7.67,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Geflügelhacksteak Bratensauce glasierte Möhren und Kartoffelgratin Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 7.69,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Seelachsfilet mit Spinat und Hirtenkäse überbacken mit Zitronen-Dill-Sauce und Gemüsereis",
-       "price": 7.09,
-       "meal": "mittag",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Chili sin carne mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Bratwurst mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.37,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-11"
+       "name": "Sub des Tages: Chicken Tandoori",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2026-12-26"
       }
      ]
     }
    ],
-   "status": "fallback"
+   "status": "ok"
   },
   {
    "id": "metzgerei-wehner",
@@ -1729,62 +1053,1186 @@
    "dishes": [],
    "days": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-07",
      "dishes": [
       {
-       "name": "Linsensuppe mit Würstchen und Brötchen",
-       "price": 6.5,
-       "date": "2026-12-05",
-       "note": "Tagesgericht"
+       "name": "Klops mit Bratensoße, gedünsteten Zwiebeln, Salzkartoffeln und Lauch-Rahmgemüse",
+       "price": 9.2,
+       "date": "2026-12-07",
+       "note": "Menü 1"
       },
       {
-       "name": "\"Schnitzel mit Soße, Pommes und Salat",
-       "price": 8.9,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
+       "name": "Gemüse-Nudelauflauf, zum Dessert Obst (veget.)",
+       "price": 7.5,
+       "date": "2026-12-07",
+       "note": "Menü 2"
       },
       {
-       "name": "\"Klops mit Bratensoße und Kartoffelsalat oder Pommes",
-       "price": 6.5,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Portion Gulaschsuppe mit Brötchen",
-       "price": 7.6,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Salatteller",
+       "name": "Salat „Art des Hauses” mit verschiedenen Salaten (veget.)",
        "price": 6.8,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
+       "date": "2026-12-07",
+       "note": "Menü 3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Hähnchen mit Pommes frites",
+       "price": 8.9,
+       "date": "2026-12-08",
+       "note": "Menü 1"
       },
       {
-       "name": "!Hsm. Bratwurst mit Bratensoße und Kartoffelsalat oder Pommes",
+       "name": "Hackfleisch-Kürbis-Kartoffelpfanne mit Zwiebeln in Rahmsoße, Dessert",
+       "price": 7.9,
+       "date": "2026-12-08",
+       "note": "Menü 2"
+      },
+      {
+       "name": "Salat „American“ mit Eisbergsalat und Hähnchennuggets",
+       "price": 6.8,
+       "date": "2026-12-08",
+       "note": "Menü 3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Schnitzel „Rhöner Art“ mit Bohnen, Champignons, Speck und Zwiebeln",
+       "price": 9.4,
+       "date": "2026-12-09",
+       "note": "Menü 1"
+      },
+      {
+       "name": "Tortellini in Schinken-Sahne-Soße, dazu gemischter Blattsalat",
+       "price": 7.5,
+       "date": "2026-12-09",
+       "note": "Menü 2"
+      },
+      {
+       "name": "Ratsherrensalat mit Tomaten, Gurken, Paprika und Käse (veget.)",
+       "price": 6.8,
+       "date": "2026-12-09",
+       "note": "Menü 3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Dunkelbier-Gulasch mit Kartoffelklößen und Chinakohlsalat mit Sahnedressing",
+       "price": 9.4,
+       "date": "2026-12-10",
+       "note": "Menü 1"
+      },
+      {
+       "name": "Gnocchi in Gorgonzolasoße, zum Dessert Joghurt (veget.)",
+       "price": 7.9,
+       "date": "2026-12-10",
+       "note": "Menü 2"
+      },
+      {
+       "name": "Gemischter grüner Salat mit Thunfisch, Ei und Zwiebelringen",
+       "price": 6.8,
+       "date": "2026-12-10",
+       "note": "Menü 3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Seelachsfil it Senfsoße, Salzkartoffel d isch Bl",
+       "price": 9.4,
+       "date": "2026-12-11",
+       "note": "Menü 1"
+      },
+      {
+       "name": "Bamberger Krautschnitte mit Kartoffelpüree, zum Dessert Schokoladenpudding",
+       "price": 7.9,
+       "date": "2026-12-11",
+       "note": "Menü 2"
+      },
+      {
+       "name": "Bunter Salatteller",
+       "price": 6.8,
+       "date": "2026-12-11",
+       "note": "Menü 3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dishes": [
+      {
+       "name": "Erbsensuppe mit Würstchen und Brötchen SPEISEN Gyr",
        "price": 6.5,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
+       "date": "2026-12-12",
+       "note": "Tagesgericht"
+      }
+     ]
+    }
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "metzgerei-schneider",
+   "name": "Fleischerei Schneider",
+   "premium": false,
+   "address": "Abtstor 3, 36037 Fulda",
+   "phone": "0661 72828",
+   "openingHours": "Mo 06:30–14:00 · Di, Mi 06:30–15:00 · Do, Fr 06:30–16:00 · Sa 07:30–13:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-07",
+     "dishes": [
+      {
+       "name": "Gulasch mit Spätzle und Salat",
+       "price": 9.0,
+       "date": "2026-12-07"
       },
       {
-       "name": "Salamibaguette",
-       "price": 3.9,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Rippchen mit Kartoffelpüree und Sauerkraut",
+       "price": 9.0,
+       "date": "2026-12-08"
       },
       {
-       "name": "Schinkenbaguette",
-       "price": 3.9,
-       "date": "2026-12-05",
-       "note": "täglich",
-       "daily": true
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Schnitzel „Italia“ mit Schwenkkartoffeln und Salat",
+       "price": 9.0,
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Rindergulasch mit Semmelknödeln und Apfel-Rotkohl",
+       "price": 9.5,
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Fleischkäse mit Spiegelei, Salzkartoffeln und Spinat",
+       "price": 9.0,
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dishes": [
+      {
+       "name": "Erbsensuppe mit Würstchen und Brötchen",
+       "price": 6.8,
+       "date": "2026-12-12"
+      },
+      {
+       "name": "Kartoffelpuffer mit Apfelmus",
+       "price": 6.0,
+       "daily": true,
+       "date": "2026-12-12"
+      }
+     ]
+    }
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "mensa-hs-fulda",
+   "name": "Mensa Hochschule Fulda",
+   "premium": false,
+   "address": "Leipziger Straße 123, 36037 Fulda",
+   "phone": "0661 67918840",
+   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-07",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
+       "price": 7.07,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Kartoffelecken aus dem Ofen mit Kräuterquark und einer Salatgarnitur Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
+       "price": 6.67,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Gebackene Hähnchenbrust im Teigmantel mit süß-saurer Sauce und Langkornreis",
+       "price": 7.67,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Gemüse-Nuggets mit Dip/Sauce des Tages und Langkornreis",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Chicken Nuggets mit Dip/Sauce des Tages mit Langkornreis",
+       "price": 7.37,
+       "meal": "abend",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weihnachtsmenü: Brew-bites-Gulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
+       "price": 8.37,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Veganes Schnitzel mit veganem Kräuter-Dip und Paprikareis",
+       "price": 7.49,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weihnachtsmenü: Herzhaftes Hirschgulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
+       "price": 9.77,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
+       "price": 7.97,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Soja-Pfannengyros mit Paprika, Zwiebeln mit veganem Tsatsiki und Vollkornreis",
+       "price": 6.47,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Vegetarische Maultaschen mit Zwiebel-Schmelz-Sauce und Schnittlauch",
+       "price": 7.57,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Schweinemedaillons mit Rotwein Sauce Spätzle und Spekulatiusbrösel",
+       "price": 8.39,
+       "meal": "mittag",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Paniertes Hähnchenschnitzel mit Dip/Sauce des Tages und Langkornreis",
+       "price": 7.17,
+       "meal": "abend",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Vegane mexikanische Enchilada mit einer Salatgarnitur",
+       "price": 7.39,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Brokkoli-Blumenkohl-Gratin mit Gorgonzolasoße und Rucola",
+       "price": 6.89,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Paniertes Putenschnitzel mit Mango-Curry-Sauce und Langkornreis",
+       "price": 7.69,
+       "meal": "mittag",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
+       "price": 7.37,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
+       "price": 8.17,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Vegane Hackbällchen nach \"Königsberger Art\", mit Kapernsauce und Salzkartoffeln Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
+       "price": 7.67,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Geflügelhacksteak Bratensauce glasierte Möhren und Kartoffelgratin Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
+       "price": 7.69,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Seelachsfilet mit Spinat und Hirtenkäse überbacken mit Zitronen-Dill-Sauce und Gemüsereis",
+       "price": 7.09,
+       "meal": "mittag",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Chili sin carne mit Dip/Sauce des Tages und Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Bratwurst mit Dip/Sauce des Tages und Langkornreis",
+       "price": 7.37,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Vegane Nuggets im Knuspermantel mit süß-saurer Sauce und Gemüsereis",
+       "price": 6.87,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Gebratenes Hähnchenbrustfilet mit körniger Dijon-Senfsauce und Gnocchi",
+       "price": 8.37,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Paniertes Seelachsfilet auf Rahmspinat und Herzoginkartoffeln",
+       "price": 7.87,
+       "meal": "mittag",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Gemüse-Nuggets mit Dip/Sauce des Tages und Langkornreis",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Chicken Nuggets mit Dip/Sauce des Tages mit Langkornreis",
+       "price": 7.37,
+       "meal": "abend",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Kichererbsen-Gemüse-Curry und Basmatireis",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vegetarische Bratwurst mit Curry-Schmand-Dip und Nudelsalat",
+       "price": 6.99,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Rinderrouladen-Pfanne mit Kartoffelpüree Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
+       "price": 8.69,
+       "meal": "mittag",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
+       "price": 7.97,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Orientalische Falafel auf Gemüse-Couscous mit Erbsen-Hummus",
+       "price": 6.67,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Tortellini mit Ricotta und Spinat gefüllt in Gemüse-Sahnesauce und Gouda überbacken und Rucola",
+       "price": 7.27,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Kartoffelklößen",
+       "price": 7.17,
+       "meal": "mittag",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Paniertes Gemüseschnitzel mit Dip/Sauce des Tages und Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Paniertes Hähnchenschnitzel mit Dip/Sauce des Tages und Langkornreis",
+       "price": 7.17,
+       "meal": "abend",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Schwarzes Bohnengemüse mit Tomaten, Schokolade und Quinoa",
+       "price": 6.87,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
+       "price": 7.87,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Paniertes Putenschnitzel mit Balsamico-Zwiebelsauce und Kartoffelgratin Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
+       "price": 8.57,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Kichererbsen Tikka Masala mit Langkornreis",
+       "price": 6.57,
+       "meal": "abend",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
+       "price": 7.37,
+       "meal": "abend",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
+       "price": 8.17,
+       "meal": "abend",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
+       "price": 7.92,
+       "meal": "abend",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Linsensuppe \"Mercimek-Corbasi\" mit Naan Brot Rezept von Studentin Dilcan",
+       "price": 6.47,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Knusprige Fischnuggets mit hausgemachter Remoulade und Pommes frites",
+       "price": 8.77,
+       "meal": "mittag",
+       "date": "2026-12-18"
       }
      ]
     }
