@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:16:53+01:00",
+ "updated": "2026-12-07T17:57:18+01:00",
  "date": "2026-12-07",
  "restaurants": [
   {
@@ -1146,30 +1146,6 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
-     "price": 7.07,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Paniertes Hähnchenschnitzel mit süß-saurer Sauce und Langkornreis",
-     "price": 7.67,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
      "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog oder Auberginencreme",
      "price": 6.77,
      "meal": "abend",
@@ -1216,30 +1192,6 @@
     {
      "date": "2026-12-07",
      "dishes": [
-      {
-       "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
-       "price": 7.07,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Paniertes Hähnchenschnitzel mit süß-saurer Sauce und Langkornreis",
-       "price": 7.67,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
       {
        "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog oder Auberginencreme",
        "price": 6.77,
@@ -2434,7 +2386,68 @@
    ],
    "fallbackUrl": "https://www.metzgerei-wiegand.de/mittagstisch/",
    "dishes": [],
-   "days": [],
+   "days": [
+    {
+     "date": "2026-12-08",
+     "dishes": [
+      {
+       "name": "Paprika- oder Jägerschnitzel mit Pommes oder Bratkartoffeln.",
+       "price": 12.0,
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Gegrillte Leiterchen mit Kartoffelecken.",
+       "price": 9.0,
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dishes": [
+      {
+       "name": "Klops mit Zwiebeln und Beilage nach Wahl.",
+       "price": 8.5,
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Gefüllte Schinkenröllchen dazu Reis und Paprikasoße.",
+       "price": 10.0,
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dishes": [
+      {
+       "name": "Gegrillte Haxe",
+       "price": 5.9,
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Gulasch mit Klößen oder Spätzle dazu Rotkraut.",
+       "price": 12.0,
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dishes": [
+      {
+       "name": "Schollenfilet mit Kartoffeln und Gemüse dazu hausmacher Remoulade.",
+       "price": 12.0,
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Gegrillter Lachs mit Bandnudeln",
+       "price": 12.0,
+       "date": "2026-12-11"
+      }
+     ]
+    }
+   ],
    "status": "closed"
   }
  ]
