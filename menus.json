@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:47:06+01:00",
+ "updated": "2026-12-07T15:16:53+01:00",
  "date": "2026-12-07",
  "restaurants": [
   {
@@ -1146,13 +1146,19 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
+     "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
+     "price": 7.07,
      "meal": "mittag",
      "date": "2026-12-07"
     },
     {
-     "name": "Vollkornpasta mit Sauce Bolognese",
+     "name": "Paniertes Hähnchenschnitzel mit süß-saurer Sauce und Langkornreis",
+     "price": 7.67,
+     "meal": "mittag",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "mittag",
      "date": "2026-12-07"
@@ -1164,55 +1170,19 @@
      "date": "2026-12-07"
     },
     {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Weizenpasta mit Gemüse-Sahnesauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Vollkornpasta mit Gemüse-Sahnesauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
-     "price": 7.07,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Kartoffelecken aus dem Ofen mit Kräuterquark und einer Salatgarnitur Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 6.67,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Gebackene Hähnchenbrust im Teigmantel mit süß-saurer Sauce und Langkornreis",
-     "price": 7.67,
-     "meal": "mittag",
-     "date": "2026-12-07"
-    },
-    {
-     "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog",
+     "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog oder Auberginencreme",
      "price": 6.77,
      "meal": "abend",
      "date": "2026-12-07"
     },
     {
-     "name": "Gemüse-Nuggets mit pflanzlichem Limetten-VeJog und Langkornreis",
-     "price": 6.77,
+     "name": "Gemüse-Nuggets mit pflanzlichem Limetten-VeJog oder Auberginencreme dazu Langkornreis",
+     "price": 6.97,
      "meal": "abend",
      "date": "2026-12-07"
     },
     {
-     "name": "Chicken Nuggets mit Dip/Sauce des Tages und Langkornreis",
+     "name": "Chicken Nuggets mit pflanzlichem Limetten-VeJog oder Auberginencreme dazu Langkornreis",
      "price": 7.37,
      "meal": "abend",
      "date": "2026-12-07"
@@ -1247,13 +1217,19 @@
      "date": "2026-12-07",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
+       "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
+       "price": 7.07,
        "meal": "mittag",
        "date": "2026-12-07"
       },
       {
-       "name": "Vollkornpasta mit Sauce Bolognese",
+       "name": "Paniertes Hähnchenschnitzel mit süß-saurer Sauce und Langkornreis",
+       "price": 7.67,
+       "meal": "mittag",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
        "meal": "mittag",
        "date": "2026-12-07"
@@ -1265,55 +1241,19 @@
        "date": "2026-12-07"
       },
       {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Weizenpasta mit Gemüse-Sahnesauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Vollkornpasta mit Gemüse-Sahnesauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Orientalische Gemüsepfanne mit Couscous und Auberginencreme",
-       "price": 7.07,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Kartoffelecken aus dem Ofen mit Kräuterquark und einer Salatgarnitur Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 6.67,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Gebackene Hähnchenbrust im Teigmantel mit süß-saurer Sauce und Langkornreis",
-       "price": 7.67,
-       "meal": "mittag",
-       "date": "2026-12-07"
-      },
-      {
-       "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog",
+       "name": "Eblypfanne mit Schmorgemüse und pflanzlichem Limetten-VeJog oder Auberginencreme",
        "price": 6.77,
        "meal": "abend",
        "date": "2026-12-07"
       },
       {
-       "name": "Gemüse-Nuggets mit pflanzlichem Limetten-VeJog und Langkornreis",
-       "price": 6.77,
+       "name": "Gemüse-Nuggets mit pflanzlichem Limetten-VeJog oder Auberginencreme dazu Langkornreis",
+       "price": 6.97,
        "meal": "abend",
        "date": "2026-12-07"
       },
       {
-       "name": "Chicken Nuggets mit Dip/Sauce des Tages und Langkornreis",
+       "name": "Chicken Nuggets mit pflanzlichem Limetten-VeJog oder Auberginencreme dazu Langkornreis",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-12-07"
