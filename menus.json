@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:26:35+01:00",
+ "updated": "2026-12-08T16:04:54+01:00",
  "date": "2026-12-08",
  "restaurants": [
   {
@@ -1107,30 +1107,6 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Mungobohnen Taler mit veganem Zitronen-Dip und Paprikareis und Rucola",
-     "price": 7.49,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Rinderhacksteak mit Dunkelbiersauce und Kartoffelknödeln",
-     "price": 9.77,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
      "name": "Vegane Bratwurst mit tomatisierten Gemüse und Pommes frites",
      "price": 7.77,
      "meal": "abend",
@@ -1183,30 +1159,6 @@
     {
      "date": "2026-12-08",
      "dishes": [
-      {
-       "name": "Mungobohnen Taler mit veganem Zitronen-Dip und Paprikareis und Rucola",
-       "price": 7.49,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Rinderhacksteak mit Dunkelbiersauce und Kartoffelknödeln",
-       "price": 9.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
       {
        "name": "Vegane Bratwurst mit tomatisierten Gemüse und Pommes frites",
        "price": 7.77,
