@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:55:09+01:00",
+ "updated": "2026-12-08T14:26:35+01:00",
  "date": "2026-12-08",
  "restaurants": [
   {
@@ -1107,13 +1107,19 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
+     "name": "Mungobohnen Taler mit veganem Zitronen-Dip und Paprikareis und Rucola",
+     "price": 7.49,
      "meal": "mittag",
      "date": "2026-12-08"
     },
     {
-     "name": "Vollkornpasta mit Sauce Bolognese",
+     "name": "Rinderhacksteak mit Dunkelbiersauce und Kartoffelknödeln",
+     "price": 9.77,
+     "meal": "mittag",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "mittag",
      "date": "2026-12-08"
@@ -1125,62 +1131,32 @@
      "date": "2026-12-08"
     },
     {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Weizenpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Vollkornpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Weihnachtsmenü: Brew-bites-Gulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-     "price": 8.37,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Veganes Schnitzel mit veganem Kräuter-Dip und Paprikareis",
-     "price": 7.49,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Weihnachtsmenü: Herzhaftes Hirschgulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-     "price": 9.77,
-     "meal": "mittag",
-     "date": "2026-12-08"
-    },
-    {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
+     "name": "Vegane Bratwurst mit tomatisierten Gemüse und Pommes frites",
+     "price": 7.77,
      "meal": "abend",
      "date": "2026-12-08"
     },
     {
-     "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+     "name": "Gemüse-Pizza mit Paprika, Zucchini, Tomaten und Gouda gebacken",
      "price": 6.77,
      "meal": "abend",
      "date": "2026-12-08"
     },
     {
-     "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-     "price": 7.97,
+     "name": "Paniertes Hähnchenschnitzel mit Champignonrahmsauce dazu Pommes frites",
+     "price": 8.57,
      "meal": "abend",
      "date": "2026-12-08"
     },
     {
      "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
+     "meal": "abend",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "Weizenpasta mit Gemüse-Sahnesauce",
+     "price": 6.37,
      "meal": "abend",
      "date": "2026-12-08"
     },
@@ -1208,13 +1184,19 @@
      "date": "2026-12-08",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
+       "name": "Mungobohnen Taler mit veganem Zitronen-Dip und Paprikareis und Rucola",
+       "price": 7.49,
        "meal": "mittag",
        "date": "2026-12-08"
       },
       {
-       "name": "Vollkornpasta mit Sauce Bolognese",
+       "name": "Rinderhacksteak mit Dunkelbiersauce und Kartoffelknödeln",
+       "price": 9.77,
+       "meal": "mittag",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
        "meal": "mittag",
        "date": "2026-12-08"
@@ -1226,62 +1208,32 @@
        "date": "2026-12-08"
       },
       {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weihnachtsmenü: Brew-bites-Gulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-       "price": 8.37,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Veganes Schnitzel mit veganem Kräuter-Dip und Paprikareis",
-       "price": 7.49,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Weihnachtsmenü: Herzhaftes Hirschgulasch mit Waldpilzen dazu Wirsinggemüse und Kartoffelknödel",
-       "price": 9.77,
-       "meal": "mittag",
-       "date": "2026-12-08"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Vegane Bratwurst mit tomatisierten Gemüse und Pommes frites",
+       "price": 7.77,
        "meal": "abend",
        "date": "2026-12-08"
       },
       {
-       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+       "name": "Gemüse-Pizza mit Paprika, Zucchini, Tomaten und Gouda gebacken",
        "price": 6.77,
        "meal": "abend",
        "date": "2026-12-08"
       },
       {
-       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.97,
+       "name": "Paniertes Hähnchenschnitzel mit Champignonrahmsauce dazu Pommes frites",
+       "price": 8.57,
        "meal": "abend",
        "date": "2026-12-08"
       },
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Weizenpasta mit Gemüse-Sahnesauce",
+       "price": 6.37,
        "meal": "abend",
        "date": "2026-12-08"
       },
