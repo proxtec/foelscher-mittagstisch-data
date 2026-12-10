@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:00:27+01:00",
+ "updated": "2026-12-10T18:00:12+01:00",
  "date": "2026-12-10",
  "restaurants": [
   {
@@ -1029,73 +1029,13 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Vollkornpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Weizenpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Vollkornpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Vegane mexikanische Enchilada mit einer Salatgarnitur",
-     "price": 7.39,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Brokkoli-Blumenkohl-Gratin mit Gorgonzolasoße und Rucola",
-     "price": 6.89,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Paniertes Putenschnitzel mit Mango-Curry-Sauce und Langkornreis",
-     "price": 7.69,
-     "meal": "mittag",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
+     "name": "Falafel-Teller mit Weißkrautsalat und veganem Tsatsiki dazu Reis",
+     "price": 7.17,
      "meal": "abend",
      "date": "2026-12-10"
     },
     {
-     "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
-     "price": 7.37,
-     "meal": "abend",
-     "date": "2026-12-10"
-    },
-    {
-     "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
+     "name": "Geflügel-Döner-Teller mit Weißkrautsalat und Knoblauchsoße dazu Reis",
      "price": 8.17,
      "meal": "abend",
      "date": "2026-12-10"
@@ -1103,6 +1043,18 @@
     {
      "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
+     "meal": "abend",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Weizenpasta mit Gemüse-Sahnesauce",
+     "price": 6.37,
+     "meal": "abend",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Feel-good-Bowl \"Asia\" marinierten Nudeln Ofen-Kürbis, Cocktailtomaten, Blattsalat, Lauch Hähnchennuggets Erdnüsse Ananas dazu Orangen-Balsamico-Dressing",
+     "price": 8.22,
      "meal": "abend",
      "date": "2026-12-10"
     },
@@ -1124,73 +1076,13 @@
      "date": "2026-12-10",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Vegane mexikanische Enchilada mit einer Salatgarnitur",
-       "price": 7.39,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Brokkoli-Blumenkohl-Gratin mit Gorgonzolasoße und Rucola",
-       "price": 6.89,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Paniertes Putenschnitzel mit Mango-Curry-Sauce und Langkornreis",
-       "price": 7.69,
-       "meal": "mittag",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Falafel-Teller mit Weißkrautsalat und veganem Tsatsiki dazu Reis",
+       "price": 7.17,
        "meal": "abend",
        "date": "2026-12-10"
       },
       {
-       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
-       "price": 7.37,
-       "meal": "abend",
-       "date": "2026-12-10"
-      },
-      {
-       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
+       "name": "Geflügel-Döner-Teller mit Weißkrautsalat und Knoblauchsoße dazu Reis",
        "price": 8.17,
        "meal": "abend",
        "date": "2026-12-10"
@@ -1198,6 +1090,18 @@
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Weizenpasta mit Gemüse-Sahnesauce",
+       "price": 6.37,
+       "meal": "abend",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Feel-good-Bowl \"Asia\" marinierten Nudeln Ofen-Kürbis, Cocktailtomaten, Blattsalat, Lauch Hähnchennuggets Erdnüsse Ananas dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
        "meal": "abend",
        "date": "2026-12-10"
       },
@@ -1273,19 +1177,13 @@
        "date": "2026-12-11"
       },
       {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Soja-Pfannengyros mit Paprika, Zwiebeln",
+       "price": 6.47,
        "meal": "abend",
        "date": "2026-12-11"
       },
       {
-       "name": "Chili sin carne mit Dip/Sauce des Tages und Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-11"
-      },
-      {
-       "name": "Bratwurst mit Dip/Sauce des Tages und Langkornreis",
+       "name": "Bratwurst mit Hausgemachte Currysauce und Pommes frites",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-12-11"
@@ -1293,6 +1191,18 @@
       {
        "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Weizenpasta",
+       "price": 6.37,
+       "meal": "abend",
+       "date": "2026-12-11"
+      },
+      {
+       "name": "Feel-good-Bowl \"Asia\" marinierten Nudeln Ofen-Kürbis, Cocktailtomaten, Blattsalat, Lauch Hähnchennuggets Erdnüsse Ananas dazu Orangen-Balsamico-Dressing",
+       "price": 8.22,
        "meal": "abend",
        "date": "2026-12-11"
       },
@@ -1307,6 +1217,35 @@
        "price": 7.92,
        "meal": "abend",
        "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-12"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-12"
+      },
+      {
+       "name": "Überbackene Maultaschen mit Zwiebel-Schmelz-Sauce und Gouda",
+       "price": 7.57,
+       "meal": "mittag",
+       "date": "2026-12-12"
+      },
+      {
+       "name": "Putengeschnetzeltes in Champignonrahmsauce mit Spätzle",
+       "price": 8.47,
+       "meal": "mittag",
+       "date": "2026-12-12"
       }
      ]
     },
