@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:49:31+01:00",
+ "updated": "2026-12-15T22:51:51+01:00",
  "date": "2026-12-15",
  "restaurants": [
   {
@@ -1470,67 +1470,13 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vollkornpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Weizenpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vollkornpasta",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Kichererbsen-Gemüse-Curry und Basmatireis",
-     "price": 6.67,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vegetarische Bratwurst mit Curry-Schmand-Dip und Nudelsalat",
-     "price": 7.07,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Rinderrouladen-Pfanne mit Kartoffelpüree Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 8.87,
-     "meal": "mittag",
-     "date": "2026-12-15"
-    },
-    {
      "name": "Gemüse-Nuggets mit süß-saurer Dip und Langkornreis",
      "price": 6.77,
      "meal": "abend",
      "date": "2026-12-15"
     },
     {
-     "name": "Chicken Nuggets mit süß-saurer Dip mit Langkornreis",
+     "name": "Chicken Nuggets veganer Hafer-Dip mit Langkornreis",
      "price": 7.37,
      "meal": "abend",
      "date": "2026-12-15"
@@ -1542,7 +1488,7 @@
      "date": "2026-12-15"
     },
     {
-     "name": "Weizenpasta mit Gorgonzolasauce",
+     "name": "Weizenpasta mit Mango-Curry-Sauce",
      "price": 6.37,
      "meal": "abend",
      "date": "2026-12-15"
@@ -1553,67 +1499,13 @@
      "date": "2026-12-15",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Weizenpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vollkornpasta",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Kichererbsen-Gemüse-Curry und Basmatireis",
-       "price": 6.67,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vegetarische Bratwurst mit Curry-Schmand-Dip und Nudelsalat",
-       "price": 7.07,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Rinderrouladen-Pfanne mit Kartoffelpüree Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 8.87,
-       "meal": "mittag",
-       "date": "2026-12-15"
-      },
-      {
        "name": "Gemüse-Nuggets mit süß-saurer Dip und Langkornreis",
        "price": 6.77,
        "meal": "abend",
        "date": "2026-12-15"
       },
       {
-       "name": "Chicken Nuggets mit süß-saurer Dip mit Langkornreis",
+       "name": "Chicken Nuggets veganer Hafer-Dip mit Langkornreis",
        "price": 7.37,
        "meal": "abend",
        "date": "2026-12-15"
@@ -1625,7 +1517,7 @@
        "date": "2026-12-15"
       },
       {
-       "name": "Weizenpasta mit Gorgonzolasauce",
+       "name": "Weizenpasta mit Mango-Curry-Sauce",
        "price": 6.37,
        "meal": "abend",
        "date": "2026-12-15"
@@ -1774,7 +1666,7 @@
       },
       {
        "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-       "price": 7.87,
+       "price": 7.77,
        "meal": "mittag",
        "date": "2026-12-17"
       },
@@ -1863,13 +1755,13 @@
       },
       {
        "name": "Linsensuppe \"Mercimek-Corbasi\" mit Naan Brot Rezept von Studentin Dilcan",
-       "price": 6.47,
+       "price": 6.97,
        "meal": "mittag",
        "date": "2026-12-18"
       },
       {
        "name": "Knusprige Fischnuggets mit hausgemachter Remoulade und Pommes frites",
-       "price": 8.77,
+       "price": 8.67,
        "meal": "mittag",
        "date": "2026-12-18"
       }
