@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:59:49+01:00",
+ "updated": "2026-12-15T08:49:31+01:00",
  "date": "2026-12-15",
  "restaurants": [
   {
@@ -1524,20 +1524,14 @@
      "date": "2026-12-15"
     },
     {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
-     "meal": "abend",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+     "name": "Gemüse-Nuggets mit süß-saurer Dip und Langkornreis",
      "price": 6.77,
      "meal": "abend",
      "date": "2026-12-15"
     },
     {
-     "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-     "price": 7.97,
+     "name": "Chicken Nuggets mit süß-saurer Dip mit Langkornreis",
+     "price": 7.37,
      "meal": "abend",
      "date": "2026-12-15"
     },
@@ -1548,20 +1542,8 @@
      "date": "2026-12-15"
     },
     {
-     "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
-     "price": 8.22,
-     "meal": "abend",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-     "price": 7.92,
-     "meal": "abend",
-     "date": "2026-12-15"
-    },
-    {
-     "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-     "price": 7.92,
+     "name": "Weizenpasta mit Gorgonzolasauce",
+     "price": 6.37,
      "meal": "abend",
      "date": "2026-12-15"
     }
@@ -1625,20 +1607,14 @@
        "date": "2026-12-15"
       },
       {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
-       "meal": "abend",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vollkorn-Pizza Gemüse mit Paprika, Zucchini, Tomaten und Gouda gebacken",
+       "name": "Gemüse-Nuggets mit süß-saurer Dip und Langkornreis",
        "price": 6.77,
        "meal": "abend",
        "date": "2026-12-15"
       },
       {
-       "name": "Rinderhacksteak mit Dip/Sauce des Tages und Langkornreis",
-       "price": 7.97,
+       "name": "Chicken Nuggets mit süß-saurer Dip mit Langkornreis",
+       "price": 7.37,
        "meal": "abend",
        "date": "2026-12-15"
       },
@@ -1649,20 +1625,8 @@
        "date": "2026-12-15"
       },
       {
-       "name": "Feel-good-Bowl \"Winter\" Ofen-Kürbis, Cocktailtomaten, Blattsalat, Rotkraut, Kichererbsen dazu Orangen-Balsamico-Dressing",
-       "price": 8.22,
-       "meal": "abend",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-15"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
+       "name": "Weizenpasta mit Gorgonzolasauce",
+       "price": 6.37,
        "meal": "abend",
        "date": "2026-12-15"
       }
@@ -1721,7 +1685,7 @@
       },
       {
        "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Kartoffelklößen",
-       "price": 7.17,
+       "price": 7.97,
        "meal": "mittag",
        "date": "2026-12-16"
       },
