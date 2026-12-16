@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:54:51+01:00",
+ "updated": "2026-12-16T16:57:13+01:00",
  "date": "2026-12-16",
  "restaurants": [
   {
@@ -1026,30 +1026,6 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Kartoffelklößen",
-     "price": 7.97,
-     "meal": "mittag",
-     "date": "2026-12-16"
-    },
-    {
-     "name": "Tortellini mit Ricotta und Spinat gefüllt in Gemüse-Sahnesauce und Gouda überbacken und Rucola",
-     "price": 7.27,
-     "meal": "mittag",
-     "date": "2026-12-16"
-    },
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-16"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-16"
-    },
-    {
      "name": "Blumenkohl-Käsetaler mit Dijon-Senfsauce und Langkornreis",
      "price": 6.57,
      "meal": "abend",
@@ -1078,30 +1054,6 @@
     {
      "date": "2026-12-16",
      "dishes": [
-      {
-       "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Kartoffelklößen",
-       "price": 7.97,
-       "meal": "mittag",
-       "date": "2026-12-16"
-      },
-      {
-       "name": "Tortellini mit Ricotta und Spinat gefüllt in Gemüse-Sahnesauce und Gouda überbacken und Rucola",
-       "price": 7.27,
-       "meal": "mittag",
-       "date": "2026-12-16"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-16"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-16"
-      },
       {
        "name": "Blumenkohl-Käsetaler mit Dijon-Senfsauce und Langkornreis",
        "price": 6.57,
