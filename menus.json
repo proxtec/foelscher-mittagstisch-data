@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:38:54+01:00",
+ "updated": "2026-12-17T14:42:55+01:00",
  "date": "2026-12-17",
  "restaurants": [
   {
@@ -1010,13 +1010,19 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
+     "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
+     "price": 7.77,
      "meal": "mittag",
      "date": "2026-12-17"
     },
     {
-     "name": "Vollkornpasta mit Sauce Bolognese",
+     "name": "Paniertes Putenschnitzel mit Waldpilzsauce und Pommes frites",
+     "price": 8.57,
+     "meal": "mittag",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "Weizenpasta mit Sauce Bolognese",
      "price": 6.77,
      "meal": "mittag",
      "date": "2026-12-17"
@@ -1028,44 +1034,8 @@
      "date": "2026-12-17"
     },
     {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Weizenpasta mit fruchtiger Tomatensauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Vollkornpasta mit fruchtiger Tomatensauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
      "name": "Schwarzes Bohnengemüse mit Tomaten, Schokolade und Quinoa",
      "price": 6.87,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-     "price": 7.77,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Paniertes Putenschnitzel mit Balsamico-Zwiebelsauce und Kartoffelgratin Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-     "price": 8.57,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-     "price": 7.77,
      "meal": "abend",
      "date": "2026-12-17"
     },
@@ -1093,13 +1063,19 @@
      "date": "2026-12-17",
      "dishes": [
       {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
+       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
+       "price": 7.77,
        "meal": "mittag",
        "date": "2026-12-17"
       },
       {
-       "name": "Vollkornpasta mit Sauce Bolognese",
+       "name": "Paniertes Putenschnitzel mit Waldpilzsauce und Pommes frites",
+       "price": 8.57,
+       "meal": "mittag",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
        "price": 6.77,
        "meal": "mittag",
        "date": "2026-12-17"
@@ -1111,44 +1087,8 @@
        "date": "2026-12-17"
       },
       {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Weizenpasta mit fruchtiger Tomatensauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Vollkornpasta mit fruchtiger Tomatensauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
        "name": "Schwarzes Bohnengemüse mit Tomaten, Schokolade und Quinoa",
        "price": 6.87,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-       "price": 7.77,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Paniertes Putenschnitzel mit Balsamico-Zwiebelsauce und Kartoffelgratin Kartoffeln aus ökologischem Anbau DE-ÖKO-007",
-       "price": 8.57,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-       "price": 7.77,
        "meal": "abend",
        "date": "2026-12-17"
       },
