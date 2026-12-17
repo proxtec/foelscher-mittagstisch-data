@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:37:05+01:00",
+ "updated": "2026-12-17T11:36:42+01:00",
  "date": "2026-12-17",
  "restaurants": [
   {
@@ -1064,20 +1064,14 @@
      "date": "2026-12-17"
     },
     {
-     "name": "Kichererbsen Tikka Masala mit Langkornreis",
-     "price": 6.57,
+     "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
+     "price": 7.77,
      "meal": "abend",
      "date": "2026-12-17"
     },
     {
-     "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
-     "price": 7.37,
-     "meal": "abend",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
-     "price": 8.17,
+     "name": "Hähnchenfiletspieß auf Ratatouillegemüse und Langkornreis",
+     "price": 7.97,
      "meal": "abend",
      "date": "2026-12-17"
     },
@@ -1088,14 +1082,8 @@
      "date": "2026-12-17"
     },
     {
-     "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-     "price": 7.92,
-     "meal": "abend",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-     "price": 7.92,
+     "name": "Weizenpasta mit veganer Champignon-Gemüsesauce",
+     "price": 6.37,
      "meal": "abend",
      "date": "2026-12-17"
     }
@@ -1159,20 +1147,14 @@
        "date": "2026-12-17"
       },
       {
-       "name": "Kichererbsen Tikka Masala mit Langkornreis",
-       "price": 6.57,
+       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
+       "price": 7.77,
        "meal": "abend",
        "date": "2026-12-17"
       },
       {
-       "name": "Gemüse Lasagne mit Tomatensauce und Rucola",
-       "price": 7.37,
-       "meal": "abend",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Geflügel-Döner-Teller mit Dip/Sauce des Tages und Langkornreis",
-       "price": 8.17,
+       "name": "Hähnchenfiletspieß auf Ratatouillegemüse und Langkornreis",
+       "price": 7.97,
        "meal": "abend",
        "date": "2026-12-17"
       },
@@ -1183,14 +1165,8 @@
        "date": "2026-12-17"
       },
       {
-       "name": "Vegane Salatbowl mit bunten Salaten der Saison dazu Vinaigrette und einem Roggenbrötchen",
-       "price": 7.92,
-       "meal": "abend",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Bunte Salatbowl mit bunten Salaten der Saison dazu Rahmdressing und einem Roggenbrötchen",
-       "price": 7.92,
+       "name": "Weizenpasta mit veganer Champignon-Gemüsesauce",
+       "price": 6.37,
        "meal": "abend",
        "date": "2026-12-17"
       }
