@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:42:55+01:00",
+ "updated": "2026-12-17T16:02:22+01:00",
  "date": "2026-12-17",
  "restaurants": [
   {
@@ -1010,30 +1010,6 @@
    "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
    "dishes": [
     {
-     "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-     "price": 7.77,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Paniertes Putenschnitzel mit Waldpilzsauce und Pommes frites",
-     "price": 8.57,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-17"
-    },
-    {
      "name": "Schwarzes Bohnengemüse mit Tomaten, Schokolade und Quinoa",
      "price": 6.87,
      "meal": "abend",
@@ -1062,30 +1038,6 @@
     {
      "date": "2026-12-17",
      "dishes": [
-      {
-       "name": "Spinat-Karotten-Rösti auf Waldpilzragout",
-       "price": 7.77,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Paniertes Putenschnitzel mit Waldpilzsauce und Pommes frites",
-       "price": 8.57,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-17"
-      },
       {
        "name": "Schwarzes Bohnengemüse mit Tomaten, Schokolade und Quinoa",
        "price": 6.87,
