@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:15:10+01:00",
+ "updated": "2026-12-18T14:17:41+01:00",
  "date": "2026-12-18",
  "restaurants": [
   {
@@ -977,176 +977,6 @@
    "status": "ok"
   },
   {
-   "id": "mensa-hs-fulda",
-   "name": "Mensa Hochschule Fulda",
-   "premium": false,
-   "address": "Leipziger Straße 123, 36037 Fulda",
-   "phone": "0661 67918840",
-   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [
-    {
-     "name": "Weizenpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Vollkornpasta mit Sauce Bolognese",
-     "price": 6.77,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Weizenpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Vollkornpasta mit Sojabolognese",
-     "price": 6.57,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Weizenpasta mit Käse-Sahnesauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Vollkornpasta mit Käse-Sahnesauce",
-     "price": 6.37,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Linsensuppe \"Mercimek-Corbasi\" mit Naan Brot Rezept von Studentin Dilcan",
-     "price": 6.97,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Langkornreis",
-     "price": 7.97,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "Knusprige Fischnuggets mit hausgemachter Remoulade und Pommes frites",
-     "price": 8.67,
-     "meal": "mittag",
-     "date": "2026-12-18"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-18",
-     "dishes": [
-      {
-       "name": "Weizenpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Vollkornpasta mit Sauce Bolognese",
-       "price": 6.77,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Weizenpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Vollkornpasta mit Sojabolognese",
-       "price": 6.57,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Weizenpasta mit Käse-Sahnesauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Vollkornpasta mit Käse-Sahnesauce",
-       "price": 6.37,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Linsensuppe \"Mercimek-Corbasi\" mit Naan Brot Rezept von Studentin Dilcan",
-       "price": 6.97,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Langkornreis",
-       "price": 7.97,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      },
-      {
-       "name": "Knusprige Fischnuggets mit hausgemachter Remoulade und Pommes frites",
-       "price": 8.67,
-       "meal": "mittag",
-       "date": "2026-12-18"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
-   "id": "metzgerei-robert-mueller",
-   "name": "Metzgerei Robert Müller",
-   "premium": false,
-   "address": "Lehnerzer Straße 6, 36039 Fulda",
-   "phone": "06655 96030",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
-   "dishes": [
-    {
-     "name": "Seelachsknusperfilet mit Kartoffelsalat",
-     "price": 8.95,
-     "date": "2026-12-18"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-18",
-     "dishes": [
-      {
-       "name": "Seelachsknusperfilet mit Kartoffelsalat",
-       "price": 8.95,
-       "date": "2026-12-18"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
    "id": "metzgerei-wiegand",
    "name": "Metzgerei Wiegand",
    "premium": false,
@@ -1603,6 +1433,165 @@
        "date": "2026-12-19",
        "note": "täglich",
        "daily": true
+      }
+     ]
+    }
+   ],
+   "status": "fallback"
+  },
+  {
+   "id": "mensa-hs-fulda",
+   "name": "Mensa Hochschule Fulda",
+   "premium": false,
+   "address": "Leipziger Straße 123, 36037 Fulda",
+   "phone": "0661 67918840",
+   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-18",
+     "dishes": [
+      {
+       "name": "Weizenpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta mit Sauce Bolognese",
+       "price": 6.77,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Weizenpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta mit Sojabolognese",
+       "price": 6.57,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Weizenpasta mit Käse-Sahnesauce",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Vollkornpasta mit Käse-Sahnesauce",
+       "price": 6.37,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Linsensuppe \"Mercimek-Corbasi\" mit Naan Brot Rezept von Studentin Dilcan",
+       "price": 6.97,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Schweinegeschnetzeltes in Rotwein-Zimt-Sauce und Langkornreis",
+       "price": 7.97,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Knusprige Fischnuggets mit hausgemachter Remoulade und Pommes frites",
+       "price": 8.67,
+       "meal": "mittag",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   ],
+   "status": "fallback"
+  },
+  {
+   "id": "metzgerei-robert-mueller",
+   "name": "Metzgerei Robert Müller",
+   "premium": false,
+   "address": "Lehnerzer Straße 6, 36039 Fulda",
+   "phone": "06655 96030",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-18",
+     "dishes": [
+      {
+       "name": "Seelachsknusperfilet mit Kartoffelsalat",
+       "price": 8.95,
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "dishes": [
+      {
+       "name": "Kotelett Gebraten mit Kartoffeln und Gemüse",
+       "price": 8.95,
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "dishes": [
+      {
+       "name": "Hirschgulasch würzig”, mit Nudeln",
+       "price": 9.95,
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "dishes": [
+      {
+       "name": "Jagerschnitzel mit Pornmes frites",
+       "price": 8.95,
+       "date": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "dishes": [
+      {
+       "name": "Heiligabend",
+       "price": null,
+       "date": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "dishes": [
+      {
+       "name": "Weihnachtstag",
+       "price": null,
+       "date": "2026-12-25"
       }
      ]
     }
