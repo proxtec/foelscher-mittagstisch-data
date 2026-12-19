@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:03:52+01:00",
+ "updated": "2026-12-19T16:32:32+01:00",
  "date": "2026-12-19",
  "restaurants": [
   {
@@ -133,6 +133,26 @@
    "status": "ok"
   },
   {
+   "id": "mensa-hs-fulda",
+   "name": "Mensa Hochschule Fulda",
+   "premium": false,
+   "address": "Leipziger Straße 123, 36037 Fulda",
+   "phone": "0661 67918840",
+   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
+   "dishes": [],
+   "days": [],
+   "status": "fallback"
+  },
+  {
    "id": "subway-fulda",
    "name": "Subway",
    "premium": false,
@@ -150,14 +170,7 @@
     6
    ],
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
-   "dishes": [
-    {
-     "name": "Sub des Tages: Chicken Tandoori",
-     "price": 3.99,
-     "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-12-19"
-    }
-   ],
+   "dishes": [],
    "days": [
     {
      "date": "2026-12-19",
@@ -391,26 +404,6 @@
      ]
     }
    ],
-   "status": "ok"
-  },
-  {
-   "id": "mensa-hs-fulda",
-   "name": "Mensa Hochschule Fulda",
-   "premium": false,
-   "address": "Leipziger Straße 123, 36037 Fulda",
-   "phone": "0661 67918840",
-   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [],
-   "days": [],
    "status": "fallback"
   },
   {
