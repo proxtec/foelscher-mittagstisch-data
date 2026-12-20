@@ -1,157 +1,7 @@
 {
- "updated": "2026-12-19T16:32:32+01:00",
- "date": "2026-12-19",
+ "updated": "2026-12-20T09:24:43+01:00",
+ "date": "2026-12-20",
  "restaurants": [
-  {
-   "id": "metzgerei-schneider",
-   "name": "Fleischerei Schneider",
-   "premium": false,
-   "address": "Abtstor 3, 36037 Fulda",
-   "phone": "0661 72828",
-   "openingHours": "Mo 06:30–14:00 · Di, Mi 06:30–15:00 · Do, Fr 06:30–16:00 · Sa 07:30–13:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
-   "dishes": [
-    {
-     "name": "Erbsensuppe mit Würstchen und Brötchen",
-     "price": 6.8,
-     "date": "2026-12-19"
-    },
-    {
-     "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-     "price": 6.5,
-     "daily": true,
-     "date": "2026-12-19"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-19",
-     "dishes": [
-      {
-       "name": "Erbsensuppe mit Würstchen und Brötchen",
-       "price": 6.8,
-       "date": "2026-12-19"
-      },
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-19"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "dishes": [
-      {
-       "name": "Kohlrouladen mit Salzkartoffeln und Salat",
-       "price": 9.0,
-       "date": "2026-12-21"
-      },
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "dishes": [
-      {
-       "name": "Hähnchencurry mit Reis und Brokkoli",
-       "price": 9.0,
-       "date": "2026-12-22"
-      },
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "dishes": [
-      {
-       "name": "Jägerschnitzel mit Pommes Frites und Salat",
-       "price": 9.0,
-       "date": "2026-12-23"
-      },
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "dishes": [
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "dishes": [
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-25"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "dishes": [
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-26"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
-   "id": "mensa-hs-fulda",
-   "name": "Mensa Hochschule Fulda",
-   "premium": false,
-   "address": "Leipziger Straße 123, 36037 Fulda",
-   "phone": "0661 67918840",
-   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [],
-   "days": [],
-   "status": "fallback"
-  },
   {
    "id": "subway-fulda",
    "name": "Subway",
@@ -170,19 +20,15 @@
     6
    ],
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
-   "dishes": [],
-   "days": [
+   "dishes": [
     {
-     "date": "2026-12-19",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Tandoori",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-19"
-      }
-     ]
-    },
+     "name": "Sub des Tages: BBQ Rib",
+     "price": 3.99,
+     "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+     "date": "2026-12-20"
+    }
+   ],
+   "days": [
     {
      "date": "2026-12-20",
      "dishes": [
@@ -402,9 +248,20 @@
        "date": "2027-01-08"
       }
      ]
+    },
+    {
+     "date": "2027-01-09",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Tandoori",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2027-01-09"
+      }
+     ]
     }
    ],
-   "status": "fallback"
+   "status": "ok"
   },
   {
    "id": "metzgerei-wehner",
@@ -1194,68 +1051,129 @@
    ],
    "fallbackUrl": "https://fleischerei-gies.de/#mittagstisch",
    "dishes": [],
+   "days": [],
+   "status": "closed"
+  },
+  {
+   "id": "metzgerei-schneider",
+   "name": "Fleischerei Schneider",
+   "premium": false,
+   "address": "Abtstor 3, 36037 Fulda",
+   "phone": "0661 72828",
+   "openingHours": "Mo 06:30–14:00 · Di, Mi 06:30–15:00 · Do, Fr 06:30–16:00 · Sa 07:30–13:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.fleischerei-schneider.com/wochenmen%C3%BC/",
+   "dishes": [],
    "days": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-21",
      "dishes": [
       {
-       "name": "Kartoffelsuppe mit Würstchen und Brötchen",
+       "name": "Kohlrouladen mit Salzkartoffeln und Salat",
+       "price": 9.0,
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
        "price": 6.5,
-       "date": "2026-12-19",
-       "note": "Tagesgericht"
+       "daily": true,
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "dishes": [
+      {
+       "name": "Hähnchencurry mit Reis und Brokkoli",
+       "price": 9.0,
+       "date": "2026-12-22"
       },
       {
-       "name": "\"Schnitzel mit Soße, Pommes und Salat",
-       "price": 8.9,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "\"Klops mit Bratensoße und Kartoffelsalat oder Pommes",
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
        "price": 6.5,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
+       "daily": true,
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "dishes": [
+      {
+       "name": "Jägerschnitzel mit Pommes Frites und Salat",
+       "price": 9.0,
+       "date": "2026-12-23"
       },
       {
-       "name": "Portion Gulaschsuppe mit Brötchen",
-       "price": 7.6,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "Salatteller",
-       "price": 6.8,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
-      },
-      {
-       "name": "!Hsm. Bratwurst mit Bratensoße und Kartoffelsalat oder Pommes",
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
        "price": 6.5,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
-      },
+       "daily": true,
+       "date": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "dishes": [
       {
-       "name": "Salamibaguette",
-       "price": 3.9,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
-      },
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
+       "price": 6.5,
+       "daily": true,
+       "date": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "dishes": [
       {
-       "name": "Schinkenbaguette",
-       "price": 3.9,
-       "date": "2026-12-19",
-       "note": "täglich",
-       "daily": true
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
+       "price": 6.5,
+       "daily": true,
+       "date": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "dishes": [
+      {
+       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
+       "price": 6.5,
+       "daily": true,
+       "date": "2026-12-26"
       }
      ]
     }
    ],
+   "status": "closed"
+  },
+  {
+   "id": "mensa-hs-fulda",
+   "name": "Mensa Hochschule Fulda",
+   "premium": false,
+   "address": "Leipziger Straße 123, 36037 Fulda",
+   "phone": "0661 67918840",
+   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
+   "dishes": [],
+   "days": [],
    "status": "closed"
   },
   {
