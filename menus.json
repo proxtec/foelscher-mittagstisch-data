@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:55:13+01:00",
+ "updated": "2026-12-23T13:15:43+01:00",
  "date": "2026-12-23",
  "restaurants": [
   {
@@ -1004,6 +1004,49 @@
    "status": "ok"
   },
   {
+   "id": "fleischerei-gies",
+   "name": "Fleischerei Gies",
+   "premium": false,
+   "locations": [
+    "Neuenberger Straße 36, Fulda",
+    "Schlitzer Straße 76, Fulda",
+    "Dr.-Dietz-Straße, Fulda",
+    "In der Burg, Großenlüder"
+   ],
+   "phone": "06648 7527",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fallbackUrl": "https://fleischerei-gies.de/#mittagstisch",
+   "dishes": [],
+   "days": [],
+   "status": "fallback"
+  },
+  {
+   "id": "mensa-hs-fulda",
+   "name": "Mensa Hochschule Fulda",
+   "premium": false,
+   "address": "Leipziger Straße 123, 36037 Fulda",
+   "phone": "0661 67918840",
+   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
+   "dishes": [],
+   "days": [],
+   "status": "fallback"
+  },
+  {
    "id": "subway-fulda",
    "name": "Subway",
    "premium": false,
@@ -1021,14 +1064,7 @@
     6
    ],
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
-   "dishes": [
-    {
-     "name": "Sub des Tages: Plant-based Chicken Teriyaki",
-     "price": 3.99,
-     "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-12-23"
-    }
-   ],
+   "dishes": [],
    "days": [
     {
      "date": "2026-12-23",
@@ -1262,49 +1298,6 @@
      ]
     }
    ],
-   "status": "ok"
-  },
-  {
-   "id": "fleischerei-gies",
-   "name": "Fleischerei Gies",
-   "premium": false,
-   "locations": [
-    "Neuenberger Straße 36, Fulda",
-    "Schlitzer Straße 76, Fulda",
-    "Dr.-Dietz-Straße, Fulda",
-    "In der Burg, Großenlüder"
-   ],
-   "phone": "06648 7527",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "fallbackUrl": "https://fleischerei-gies.de/#mittagstisch",
-   "dishes": [],
-   "days": [],
-   "status": "fallback"
-  },
-  {
-   "id": "mensa-hs-fulda",
-   "name": "Mensa Hochschule Fulda",
-   "premium": false,
-   "address": "Leipziger Straße 123, 36037 Fulda",
-   "phone": "0661 67918840",
-   "lunchHours": "Mo–Fr 11:15–14:00 · Sa 11:30–14:00",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fallbackUrl": "https://www.stwgi.de/mensa-hochschule-fulda",
-   "dishes": [],
-   "days": [],
    "status": "fallback"
   },
   {
