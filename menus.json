@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:00:11+01:00",
+ "updated": "2026-12-24T11:59:45+01:00",
  "date": "2026-12-24",
  "restaurants": [
   {
@@ -1228,6 +1228,56 @@
        "name": "Weihnachtstag",
        "price": null,
        "date": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "dishes": [
+      {
+       "name": "Gebratene Gansebrust in Orangensauce, mit Rotkraut und Knödel",
+       "price": 15.95,
+       "date": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "dishes": [
+      {
+       "name": "Putengeschnetzeltes mit Champignonrahrnsauce und Beilage",
+       "price": 9.45,
+       "date": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "dishes": [
+      {
+       "name": "Uberbackenes Schnitzel yorn Schwein, mit frites",
+       "price": 8.95,
+       "date": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "dishes": [
+      {
+       "name": "Silvester",
+       "price": null,
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "dishes": [
+      {
+       "name": "Neujahr",
+       "price": null,
+       "date": "2027-01-01"
       }
      ]
     }
