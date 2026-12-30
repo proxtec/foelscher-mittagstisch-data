@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:47:02+01:00",
+ "updated": "2026-12-30T15:40:50+01:00",
  "date": "2026-12-30",
  "restaurants": [
   {
@@ -998,61 +998,6 @@
    "status": "ok"
   },
   {
-   "id": "metzgerei-robert-mueller",
-   "name": "Metzgerei Robert Müller",
-   "premium": false,
-   "address": "Lehnerzer Straße 6, 36039 Fulda",
-   "phone": "06655 96030",
-   "lunchDays": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
-   "dishes": [
-    {
-     "name": "Uberbackenes Schnitzel yorn Schwein, mit frites",
-     "price": 8.95,
-     "date": "2026-12-30"
-    }
-   ],
-   "days": [
-    {
-     "date": "2026-12-30",
-     "dishes": [
-      {
-       "name": "Uberbackenes Schnitzel yorn Schwein, mit frites",
-       "price": 8.95,
-       "date": "2026-12-30"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "dishes": [
-      {
-       "name": "Silvester",
-       "price": null,
-       "date": "2026-12-31"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "dishes": [
-      {
-       "name": "Neujahr",
-       "price": null,
-       "date": "2027-01-01"
-      }
-     ]
-    }
-   ],
-   "status": "ok"
-  },
-  {
    "id": "subway-fulda",
    "name": "Subway",
    "premium": false,
@@ -1645,6 +1590,105 @@
        "name": "Seelachsfilet in Sesam paniert auf Wok-Gemüse mit Reis",
        "price": 8.47,
        "meal": "mittag",
+       "date": "2027-01-08"
+      }
+     ]
+    }
+   ],
+   "status": "fallback"
+  },
+  {
+   "id": "metzgerei-robert-mueller",
+   "name": "Metzgerei Robert Müller",
+   "premium": false,
+   "address": "Lehnerzer Straße 6, 36039 Fulda",
+   "phone": "06655 96030",
+   "lunchDays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
+   "dishes": [],
+   "days": [
+    {
+     "date": "2026-12-30",
+     "dishes": [
+      {
+       "name": "Uberbackenes Schnitzel yorn Schwein, mit frites",
+       "price": 8.95,
+       "date": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "dishes": [
+      {
+       "name": "Silvester",
+       "price": null,
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "dishes": [
+      {
+       "name": "Neujahr",
+       "price": null,
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "dishes": [
+      {
+       "name": "Gyros vom Schwein mit Bratkartoffeln und Tzaziki",
+       "price": 8.95,
+       "date": "2027-01-04"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "dishes": [
+      {
+       "name": "Schaschliktopf „feurig”, mit Kartoffelpüree",
+       "price": 8.95,
+       "date": "2027-01-05"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "dishes": [
+      {
+       "name": "Gebratenes Schnitzel mit Jäger- oder Zwiebelsauce und Pornmes",
+       "price": 8.95,
+       "date": "2027-01-06"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "dishes": [
+      {
+       "name": "Rinderroulade „nausgernacht”, mit Kartoffelgratin",
+       "price": 9.95,
+       "date": "2027-01-07"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "dishes": [
+      {
+       "name": "Wiener Backfisch mit Kartoffelsalat und Rernoulade",
+       "price": 8.95,
        "date": "2027-01-08"
       }
      ]
