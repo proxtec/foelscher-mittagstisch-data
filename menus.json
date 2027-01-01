@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T18:59:41+01:00",
- "date": "2026-12-31",
+ "updated": "2027-01-01T10:56:19+01:00",
+ "date": "2027-01-01",
  "restaurants": [
   {
    "id": "es-bar",
@@ -19,148 +19,74 @@
     {
      "name": "Hamburger",
      "price": 8.5,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "Der Klassiker"
     },
     {
      "name": "Cheeseburger",
      "price": 9.5,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "plus Käse und gebratenen Zwiebeln"
     },
     {
      "name": "BBQ Burger",
      "price": 11.0,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "Bacon & BBQ-Soße"
     },
     {
      "name": "Chicken Burger",
      "price": 11.0,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "Knuspriges Hähnchen, Caesar-Style"
     },
     {
      "name": "Grillgemüse Burger (vegetarisch)",
      "price": 9.5,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "Mediterranes Gemüse im Brioche"
     },
     {
      "name": "Camembert Burger (vegetarisch)",
      "price": 11.0,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "Cremiger Käse mit Preiselbeeren"
     },
     {
      "name": "Kartoffelsuppe",
      "price": 7.0,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "mit Brot aus der Backstube"
     },
     {
      "name": "Gulaschsuppe",
      "price": 8.5,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "mit Brot aus der Backstube"
     },
     {
      "name": "Bratwurst",
      "price": 4.0,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "note": "im Brötchen oder mit Brot"
     },
     {
      "name": "Rindswurst",
      "price": 4.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "name": "Currywurst",
      "price": 4.5,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "name": "Currywurst mit Pommes",
      "price": 8.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-31",
-     "dishes": [
-      {
-       "name": "Hamburger",
-       "price": 8.5,
-       "date": "2026-12-31",
-       "note": "Der Klassiker"
-      },
-      {
-       "name": "Cheeseburger",
-       "price": 9.5,
-       "date": "2026-12-31",
-       "note": "plus Käse und gebratenen Zwiebeln"
-      },
-      {
-       "name": "BBQ Burger",
-       "price": 11.0,
-       "date": "2026-12-31",
-       "note": "Bacon & BBQ-Soße"
-      },
-      {
-       "name": "Chicken Burger",
-       "price": 11.0,
-       "date": "2026-12-31",
-       "note": "Knuspriges Hähnchen, Caesar-Style"
-      },
-      {
-       "name": "Grillgemüse Burger (vegetarisch)",
-       "price": 9.5,
-       "date": "2026-12-31",
-       "note": "Mediterranes Gemüse im Brioche"
-      },
-      {
-       "name": "Camembert Burger (vegetarisch)",
-       "price": 11.0,
-       "date": "2026-12-31",
-       "note": "Cremiger Käse mit Preiselbeeren"
-      },
-      {
-       "name": "Kartoffelsuppe",
-       "price": 7.0,
-       "date": "2026-12-31",
-       "note": "mit Brot aus der Backstube"
-      },
-      {
-       "name": "Gulaschsuppe",
-       "price": 8.5,
-       "date": "2026-12-31",
-       "note": "mit Brot aus der Backstube"
-      },
-      {
-       "name": "Bratwurst",
-       "price": 4.0,
-       "date": "2026-12-31",
-       "note": "im Brötchen oder mit Brot"
-      },
-      {
-       "name": "Rindswurst",
-       "price": 4.0,
-       "date": "2026-12-31"
-      },
-      {
-       "name": "Currywurst",
-       "price": 4.5,
-       "date": "2026-12-31"
-      },
-      {
-       "name": "Currywurst mit Pommes",
-       "price": 8.0,
-       "date": "2026-12-31"
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "dishes": [
@@ -826,6 +752,80 @@
        "date": "2027-01-13"
       }
      ]
+    },
+    {
+     "date": "2027-01-14",
+     "dishes": [
+      {
+       "name": "Hamburger",
+       "price": 8.5,
+       "date": "2027-01-14",
+       "note": "Der Klassiker"
+      },
+      {
+       "name": "Cheeseburger",
+       "price": 9.5,
+       "date": "2027-01-14",
+       "note": "plus Käse und gebratenen Zwiebeln"
+      },
+      {
+       "name": "BBQ Burger",
+       "price": 11.0,
+       "date": "2027-01-14",
+       "note": "Bacon & BBQ-Soße"
+      },
+      {
+       "name": "Chicken Burger",
+       "price": 11.0,
+       "date": "2027-01-14",
+       "note": "Knuspriges Hähnchen, Caesar-Style"
+      },
+      {
+       "name": "Grillgemüse Burger (vegetarisch)",
+       "price": 9.5,
+       "date": "2027-01-14",
+       "note": "Mediterranes Gemüse im Brioche"
+      },
+      {
+       "name": "Camembert Burger (vegetarisch)",
+       "price": 11.0,
+       "date": "2027-01-14",
+       "note": "Cremiger Käse mit Preiselbeeren"
+      },
+      {
+       "name": "Kartoffelsuppe",
+       "price": 7.0,
+       "date": "2027-01-14",
+       "note": "mit Brot aus der Backstube"
+      },
+      {
+       "name": "Gulaschsuppe",
+       "price": 8.5,
+       "date": "2027-01-14",
+       "note": "mit Brot aus der Backstube"
+      },
+      {
+       "name": "Bratwurst",
+       "price": 4.0,
+       "date": "2027-01-14",
+       "note": "im Brötchen oder mit Brot"
+      },
+      {
+       "name": "Rindswurst",
+       "price": 4.0,
+       "date": "2027-01-14"
+      },
+      {
+       "name": "Currywurst",
+       "price": 4.5,
+       "date": "2027-01-14"
+      },
+      {
+       "name": "Currywurst mit Pommes",
+       "price": 8.0,
+       "date": "2027-01-14"
+      }
+     ]
     }
    ],
    "status": "ok"
@@ -851,21 +851,10 @@
      "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
      "price": 6.5,
      "daily": true,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-31",
-     "dishes": [
-      {
-       "name": "Veggie-Schnitzel mit Tomatensoße u. Reis",
-       "price": 6.5,
-       "daily": true,
-       "date": "2026-12-31"
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "dishes": [
@@ -996,24 +985,13 @@
    "fallbackUrl": "https://www.subway.com/de-de/campaigns/suboftheday",
    "dishes": [
     {
-     "name": "Sub des Tages: Chicken Fajita",
+     "name": "Sub des Tages: Tuna",
      "price": 3.99,
      "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     }
    ],
    "days": [
-    {
-     "date": "2026-12-31",
-     "dishes": [
-      {
-       "name": "Sub des Tages: Chicken Fajita",
-       "price": 3.99,
-       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
-       "date": "2026-12-31"
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "dishes": [
@@ -1231,6 +1209,17 @@
        "price": 3.99,
        "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
        "date": "2027-01-20"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "dishes": [
+      {
+       "name": "Sub des Tages: Chicken Fajita",
+       "price": 3.99,
+       "note": "Footlong 7,98 € · Menü 5,99 € / 9,98 €",
+       "date": "2027-01-21"
       }
      ]
     }
@@ -1592,16 +1581,6 @@
    "fallbackUrl": "https://www.metzgerei-robert-mueller.de/angebote/",
    "dishes": [],
    "days": [
-    {
-     "date": "2026-12-31",
-     "dishes": [
-      {
-       "name": "Silvester",
-       "price": null,
-       "date": "2026-12-31"
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "dishes": [
